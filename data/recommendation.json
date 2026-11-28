@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T15:06:45.711Z",
+  "updated": "2026-11-28T23:25:08.279Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     12,
@@ -30,7 +30,7 @@
       },
       "13": {
         "team": "Denver Broncos",
-        "prob": 87,
+        "prob": 89,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
@@ -89,7 +89,7 @@
       },
       "13": {
         "team": "Denver Broncos",
-        "prob": 87,
+        "prob": 89,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
