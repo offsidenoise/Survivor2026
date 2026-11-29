@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T05:47:30.382Z",
+  "updated": "2026-11-29T15:07:12.868Z",
   "season": 2026,
   "currentWeek": 12,
   "weeks": {
@@ -3657,7 +3657,7 @@
           },
           "espnOdds": {
             "details": "CIN -9.5",
-            "overUnder": 47.5,
+            "overUnder": 48.5,
             "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
@@ -3769,7 +3769,7 @@
           },
           "espnOdds": {
             "details": "JAX -13.5",
-            "overUnder": 48.5,
+            "overUnder": 47.5,
             "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
@@ -3825,7 +3825,7 @@
           },
           "espnOdds": {
             "details": "NE -3",
-            "overUnder": 35.5,
+            "overUnder": 36.5,
             "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
@@ -4078,8 +4078,8 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png"
           },
           "espnOdds": {
-            "details": "LAR -1.5",
-            "overUnder": 44.5,
+            "details": "KC -1.5",
+            "overUnder": 43.5,
             "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null

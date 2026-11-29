@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T11:00:03.182Z",
+  "updated": "2026-11-29T15:07:13.053Z",
   "odds": {
     "Cowboys_Seahawks": {
       "teams": {
@@ -24,8 +24,8 @@
     },
     "Panthers_Vikings": {
       "teams": {
-        "Vikings": 70,
-        "Panthers": 30
+        "Vikings": 69,
+        "Panthers": 31
       },
       "eventTicker": "KXNFLGAME-26DEC06CARMIN"
     },
@@ -38,8 +38,8 @@
     },
     "Cardinals_Eagles": {
       "teams": {
-        "Eagles": 63,
-        "Cardinals": 37
+        "Eagles": 62,
+        "Cardinals": 38
       },
       "eventTicker": "KXNFLGAME-26DEC06PHIARI"
     },
@@ -52,8 +52,8 @@
     },
     "49ers_Giants": {
       "teams": {
-        "49ers": 74,
-        "Giants": 26
+        "49ers": 73,
+        "Giants": 27
       },
       "eventTicker": "KXNFLGAME-26DEC06SFNYG"
     },
@@ -66,36 +66,36 @@
     },
     "Falcons_Lions": {
       "teams": {
-        "Lions": 67,
-        "Falcons": 33
+        "Lions": 69,
+        "Falcons": 31
       },
       "eventTicker": "KXNFLGAME-26DEC06DETATL"
     },
     "Commanders_Titans": {
       "teams": {
-        "Commanders": 68,
-        "Titans": 32
+        "Commanders": 67,
+        "Titans": 33
       },
       "eventTicker": "KXNFLGAME-26DEC06WASTEN"
     },
     "Packers_Saints": {
       "teams": {
-        "Saints": 32,
-        "Packers": 68
+        "Saints": 33,
+        "Packers": 67
       },
       "eventTicker": "KXNFLGAME-26DEC06GBNO"
     },
     "Bears_Jaguars": {
       "teams": {
-        "Jaguars": 39,
-        "Bears": 61
+        "Jaguars": 40,
+        "Bears": 60
       },
       "eventTicker": "KXNFLGAME-26DEC06JACCHI"
     },
     "Chiefs_Rams": {
       "teams": {
-        "Rams": 47,
-        "Chiefs": 53
+        "Rams": 46,
+        "Chiefs": 54
       },
       "eventTicker": "KXNFLGAME-26DEC03KCLAR"
     },
@@ -136,15 +136,15 @@
     },
     "Dolphins_Jets": {
       "teams": {
-        "Jets": 70,
-        "Dolphins": 30
+        "Jets": 71,
+        "Dolphins": 29
       },
       "eventTicker": "KXNFLGAME-26NOV29NYJMIA"
     },
     "Colts_Giants": {
       "teams": {
-        "Giants": 69,
-        "Colts": 31
+        "Giants": 68,
+        "Colts": 32
       },
       "eventTicker": "KXNFLGAME-26NOV29NYGIND"
     },
