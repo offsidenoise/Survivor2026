@@ -1,24 +1,24 @@
 {
-  "updated": "2026-11-29T19:08:57.179Z",
+  "updated": "2026-11-29T23:43:12.061Z",
   "odds": {
     "Cowboys_Seahawks": {
       "teams": {
-        "Seahawks": 70,
-        "Cowboys": 30
+        "Seahawks": 73,
+        "Cowboys": 27
       },
       "eventTicker": "KXNFLGAME-26DEC07DALSEA"
     },
     "Steelers_Texans": {
       "teams": {
-        "Steelers": 37,
-        "Texans": 63
+        "Steelers": 43,
+        "Texans": 57
       },
       "eventTicker": "KXNFLGAME-26DEC06HOUPIT"
     },
     "Bills_Patriots": {
       "teams": {
-        "Patriots": 14,
-        "Bills": 86
+        "Patriots": 16,
+        "Bills": 84
       },
       "eventTicker": "KXNFLGAME-26DEC06BUFNE"
     },
@@ -31,22 +31,22 @@
     },
     "Broncos_Dolphins": {
       "teams": {
-        "Dolphins": 12,
-        "Broncos": 88
+        "Dolphins": 10,
+        "Broncos": 90
       },
       "eventTicker": "KXNFLGAME-26DEC06MIADEN"
     },
     "Cardinals_Eagles": {
       "teams": {
-        "Eagles": 61,
-        "Cardinals": 39
+        "Eagles": 63,
+        "Cardinals": 37
       },
       "eventTicker": "KXNFLGAME-26DEC06PHIARI"
     },
     "Buccaneers_Chargers": {
       "teams": {
-        "Buccaneers": 71,
-        "Chargers": 29
+        "Buccaneers": 74,
+        "Chargers": 26
       },
       "eventTicker": "KXNFLGAME-26DEC06LACTB"
     },
@@ -59,36 +59,36 @@
     },
     "Bengals_Browns": {
       "teams": {
-        "Browns": 32,
-        "Bengals": 68
+        "Browns": 30,
+        "Bengals": 70
       },
       "eventTicker": "KXNFLGAME-26DEC06CINCLE"
     },
     "Falcons_Lions": {
       "teams": {
-        "Lions": 68,
-        "Falcons": 32
+        "Lions": 67,
+        "Falcons": 33
       },
       "eventTicker": "KXNFLGAME-26DEC06DETATL"
     },
     "Commanders_Titans": {
       "teams": {
-        "Commanders": 69,
-        "Titans": 31
+        "Commanders": 72,
+        "Titans": 28
       },
       "eventTicker": "KXNFLGAME-26DEC06WASTEN"
     },
     "Packers_Saints": {
       "teams": {
-        "Saints": 32,
-        "Packers": 68
+        "Saints": 30,
+        "Packers": 70
       },
       "eventTicker": "KXNFLGAME-26DEC06GBNO"
     },
     "Bears_Jaguars": {
       "teams": {
-        "Jaguars": 39,
-        "Bears": 61
+        "Jaguars": 36,
+        "Bears": 64
       },
       "eventTicker": "KXNFLGAME-26DEC06JACCHI"
     },
@@ -108,73 +108,31 @@
     },
     "Chargers_Patriots": {
       "teams": {
-        "Patriots": 62,
-        "Chargers": 38
+        "Patriots": 99,
+        "Chargers": 1
       },
       "eventTicker": "KXNFLGAME-26NOV29NELAC"
     },
     "Cardinals_Commanders": {
       "teams": {
-        "Commanders": 72,
-        "Cardinals": 28
+        "Commanders": 88,
+        "Cardinals": 12
       },
       "eventTicker": "KXNFLGAME-26NOV29WASARI"
     },
     "49ers_Seahawks": {
       "teams": {
-        "49ers": 48,
-        "Seahawks": 52
+        "49ers": 24,
+        "Seahawks": 76
       },
       "eventTicker": "KXNFLGAME-26NOV29SEASF"
     },
-    "Jaguars_Titans": {
-      "teams": {
-        "Titans": 4,
-        "Jaguars": 96
-      },
-      "eventTicker": "KXNFLGAME-26NOV29TENJAC"
-    },
-    "Dolphins_Jets": {
-      "teams": {
-        "Jets": 75,
-        "Dolphins": 25
-      },
-      "eventTicker": "KXNFLGAME-26NOV29NYJMIA"
-    },
-    "Colts_Giants": {
-      "teams": {
-        "Giants": 81,
-        "Colts": 19
-      },
-      "eventTicker": "KXNFLGAME-26NOV29NYGIND"
-    },
     "Browns_Raiders": {
       "teams": {
-        "Raiders": 31,
-        "Browns": 69
+        "Raiders": 30,
+        "Browns": 70
       },
       "eventTicker": "KXNFLGAME-26NOV29LVCLE"
-    },
-    "Bengals_Saints": {
-      "teams": {
-        "Saints": 12,
-        "Bengals": 88
-      },
-      "eventTicker": "KXNFLGAME-26NOV29NOCIN"
-    },
-    "Falcons_Vikings": {
-      "teams": {
-        "Vikings": 86,
-        "Falcons": 14
-      },
-      "eventTicker": "KXNFLGAME-26NOV29ATLMIN"
-    },
-    "Ravens_Texans": {
-      "teams": {
-        "Texans": 49,
-        "Ravens": 51
-      },
-      "eventTicker": "KXNFLGAME-26NOV29BALHOU"
     }
   },
   "unmapped": []
