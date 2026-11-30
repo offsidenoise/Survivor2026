@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-30T06:24:23.705Z",
+  "updated": "2026-11-30T10:04:09.902Z",
   "odds": {
     "Cowboys_Seahawks": {
       "teams": {
-        "Seahawks": 73,
-        "Cowboys": 27
+        "Seahawks": 72,
+        "Cowboys": 28
       },
       "eventTicker": "KXNFLGAME-26DEC07DALSEA"
     },
@@ -17,8 +17,8 @@
     },
     "Bills_Patriots": {
       "teams": {
-        "Patriots": 17,
-        "Bills": 83
+        "Patriots": 18,
+        "Bills": 82
       },
       "eventTicker": "KXNFLGAME-26DEC06BUFNE"
     },
@@ -59,8 +59,8 @@
     },
     "Bengals_Browns": {
       "teams": {
-        "Browns": 23,
-        "Bengals": 77
+        "Browns": 22,
+        "Bengals": 78
       },
       "eventTicker": "KXNFLGAME-26DEC06CINCLE"
     },
@@ -87,8 +87,8 @@
     },
     "Bears_Jaguars": {
       "teams": {
-        "Jaguars": 36,
-        "Bears": 64
+        "Jaguars": 37,
+        "Bears": 63
       },
       "eventTicker": "KXNFLGAME-26DEC06JACCHI"
     },
@@ -101,8 +101,8 @@
     },
     "Buccaneers_Panthers": {
       "teams": {
-        "Buccaneers": 63,
-        "Panthers": 37
+        "Buccaneers": 64,
+        "Panthers": 36
       },
       "eventTicker": "KXNFLGAME-26NOV30CARTB"
     }
