@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T23:44:17.807Z",
+  "updated": "2026-11-30T06:25:48.674Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     12,
@@ -16,17 +16,17 @@
   "originalRecommendation": {
     "week": 12,
     "pick": {
-      "team": "Los Angeles Rams",
+      "team": "New England Patriots",
       "prob": 100,
       "source": "final-result",
-      "opponent": "Green Bay Packers"
+      "opponent": "Los Angeles Chargers"
     },
     "fullSeasonPlan": {
       "12": {
-        "team": "Los Angeles Rams",
+        "team": "New England Patriots",
         "prob": 100,
         "source": "final-result",
-        "opponent": "Green Bay Packers"
+        "opponent": "Los Angeles Chargers"
       },
       "13": {
         "team": "Denver Broncos",
@@ -75,17 +75,17 @@
   "crowdAdjustedRecommendation": {
     "week": 12,
     "pick": {
-      "team": "Los Angeles Rams",
+      "team": "New England Patriots",
       "prob": 100,
       "source": "final-result",
-      "opponent": "Green Bay Packers"
+      "opponent": "Los Angeles Chargers"
     },
     "fullSeasonPlan": {
       "12": {
-        "team": "Los Angeles Rams",
+        "team": "New England Patriots",
         "prob": 100,
         "source": "final-result",
-        "opponent": "Green Bay Packers"
+        "opponent": "Los Angeles Chargers"
       },
       "13": {
         "team": "Denver Broncos",

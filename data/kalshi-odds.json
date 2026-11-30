@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T01:20:29.586Z",
+  "updated": "2026-11-30T06:24:23.705Z",
   "odds": {
     "Cowboys_Seahawks": {
       "teams": {
@@ -10,8 +10,8 @@
     },
     "Steelers_Texans": {
       "teams": {
-        "Steelers": 42,
-        "Texans": 58
+        "Steelers": 41,
+        "Texans": 59
       },
       "eventTicker": "KXNFLGAME-26DEC06HOUPIT"
     },
@@ -24,8 +24,8 @@
     },
     "Panthers_Vikings": {
       "teams": {
-        "Vikings": 69,
-        "Panthers": 31
+        "Vikings": 70,
+        "Panthers": 30
       },
       "eventTicker": "KXNFLGAME-26DEC06CARMIN"
     },
@@ -38,8 +38,8 @@
     },
     "Cardinals_Eagles": {
       "teams": {
-        "Eagles": 63,
-        "Cardinals": 37
+        "Eagles": 62,
+        "Cardinals": 38
       },
       "eventTicker": "KXNFLGAME-26DEC06PHIARI"
     },
@@ -52,36 +52,36 @@
     },
     "49ers_Giants": {
       "teams": {
-        "49ers": 71,
-        "Giants": 29
+        "49ers": 70,
+        "Giants": 30
       },
       "eventTicker": "KXNFLGAME-26DEC06SFNYG"
     },
     "Bengals_Browns": {
       "teams": {
-        "Browns": 31,
-        "Bengals": 69
+        "Browns": 23,
+        "Bengals": 77
       },
       "eventTicker": "KXNFLGAME-26DEC06CINCLE"
     },
     "Falcons_Lions": {
       "teams": {
-        "Lions": 67,
-        "Falcons": 33
+        "Lions": 68,
+        "Falcons": 32
       },
       "eventTicker": "KXNFLGAME-26DEC06DETATL"
     },
     "Commanders_Titans": {
       "teams": {
-        "Commanders": 71,
-        "Titans": 29
+        "Commanders": 70,
+        "Titans": 30
       },
       "eventTicker": "KXNFLGAME-26DEC06WASTEN"
     },
     "Packers_Saints": {
       "teams": {
-        "Saints": 28,
-        "Packers": 72
+        "Saints": 27,
+        "Packers": 73
       },
       "eventTicker": "KXNFLGAME-26DEC06GBNO"
     },
@@ -101,17 +101,10 @@
     },
     "Buccaneers_Panthers": {
       "teams": {
-        "Buccaneers": 61,
-        "Panthers": 39
+        "Buccaneers": 63,
+        "Panthers": 37
       },
       "eventTicker": "KXNFLGAME-26NOV30CARTB"
-    },
-    "Browns_Raiders": {
-      "teams": {
-        "Raiders": 28,
-        "Browns": 72
-      },
-      "eventTicker": "KXNFLGAME-26NOV29LVCLE"
     }
   },
   "unmapped": []
