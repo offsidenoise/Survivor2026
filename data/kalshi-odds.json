@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T23:21:16.921Z",
+  "updated": "2026-12-01T01:09:39.804Z",
   "odds": {
     "Cowboys_Seahawks": {
       "teams": {
@@ -17,8 +17,8 @@
     },
     "Bills_Patriots": {
       "teams": {
-        "Patriots": 19,
-        "Bills": 81
+        "Patriots": 18,
+        "Bills": 82
       },
       "eventTicker": "KXNFLGAME-26DEC06BUFNE"
     },
@@ -45,8 +45,8 @@
     },
     "Buccaneers_Chargers": {
       "teams": {
-        "Buccaneers": 74,
-        "Chargers": 26
+        "Buccaneers": 75,
+        "Chargers": 25
       },
       "eventTicker": "KXNFLGAME-26DEC06LACTB"
     },
@@ -101,8 +101,8 @@
     },
     "Buccaneers_Panthers": {
       "teams": {
-        "Buccaneers": 63,
-        "Panthers": 37
+        "Buccaneers": 62,
+        "Panthers": 38
       },
       "eventTicker": "KXNFLGAME-26NOV30CARTB"
     }
