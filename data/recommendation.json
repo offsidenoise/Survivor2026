@@ -1,8 +1,7 @@
 {
-  "updated": "2026-12-02T01:20:26.593Z",
+  "updated": "2026-12-03T06:21:20.509Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
-    12,
     13,
     14,
     15,
@@ -12,60 +11,57 @@
   ],
   "powerIndexHealthy": true,
   "yahooCrowdHealthy": true,
-  "evHealthy": false,
+  "evHealthy": true,
   "originalRecommendation": {
-    "week": 12,
+    "week": 13,
     "pick": {
-      "team": "New England Patriots",
-      "prob": 100,
-      "source": "final-result",
-      "opponent": "Los Angeles Chargers"
+      "team": "Denver Broncos",
+      "prob": 91,
+      "source": "kalshi",
+      "opponent": "Miami Dolphins",
+      "crowdPct": 47.12,
+      "ev": 0.02166666666666673
     },
     "fullSeasonPlan": {
-      "12": {
-        "team": "New England Patriots",
-        "prob": 100,
-        "source": "final-result",
-        "opponent": "Los Angeles Chargers"
-      },
       "13": {
         "team": "Denver Broncos",
         "prob": 91,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
-        "crowdPct": null
+        "crowdPct": 47.12,
+        "ev": 0.02166666666666673
       },
       "14": {
         "team": "Chicago Bears",
-        "prob": 92,
+        "prob": 90,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "15": {
         "team": "Kansas City Chiefs",
-        "prob": 86.466,
+        "prob": 86.86500000000001,
         "source": "powerindex",
         "opponent": "New England Patriots",
         "crowdPct": null
       },
       "16": {
-        "team": "New Orleans Saints",
-        "prob": 78.825,
+        "team": "Detroit Lions",
+        "prob": 75.762,
         "source": "powerindex",
-        "opponent": "Arizona Cardinals",
+        "opponent": "New York Giants",
         "crowdPct": null
       },
       "17": {
         "team": "Buffalo Bills",
-        "prob": 90.499,
+        "prob": 90.425,
         "source": "powerindex",
         "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "18": {
         "team": "San Francisco 49ers",
-        "prob": 95.113,
+        "prob": 95.336,
         "source": "powerindex",
         "opponent": "Arizona Cardinals",
         "crowdPct": null
@@ -73,58 +69,55 @@
     }
   },
   "crowdAdjustedRecommendation": {
-    "week": 12,
+    "week": 13,
     "pick": {
-      "team": "New England Patriots",
-      "prob": 100,
-      "source": "final-result",
-      "opponent": "Los Angeles Chargers"
+      "team": "Denver Broncos",
+      "prob": 91,
+      "source": "kalshi",
+      "opponent": "Miami Dolphins",
+      "crowdPct": 47.12,
+      "ev": 0.02166666666666673
     },
     "fullSeasonPlan": {
-      "12": {
-        "team": "New England Patriots",
-        "prob": 100,
-        "source": "final-result",
-        "opponent": "Los Angeles Chargers"
-      },
       "13": {
         "team": "Denver Broncos",
         "prob": 91,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
-        "crowdPct": null
+        "crowdPct": 47.12,
+        "ev": 0.02166666666666673
       },
       "14": {
         "team": "Chicago Bears",
-        "prob": 92,
+        "prob": 90,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "15": {
         "team": "Kansas City Chiefs",
-        "prob": 86.466,
+        "prob": 86.86500000000001,
         "source": "powerindex",
         "opponent": "New England Patriots",
         "crowdPct": null
       },
       "16": {
-        "team": "New Orleans Saints",
-        "prob": 78.825,
+        "team": "Detroit Lions",
+        "prob": 75.762,
         "source": "powerindex",
-        "opponent": "Arizona Cardinals",
+        "opponent": "New York Giants",
         "crowdPct": null
       },
       "17": {
         "team": "Buffalo Bills",
-        "prob": 90.499,
+        "prob": 90.425,
         "source": "powerindex",
         "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "18": {
         "team": "San Francisco 49ers",
-        "prob": 95.113,
+        "prob": 95.336,
         "source": "powerindex",
         "opponent": "Arizona Cardinals",
         "crowdPct": null
