@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-03T06:19:52.672Z",
+  "updated": "2026-12-03T12:54:33.441Z",
   "odds": {
     "Jaguars_Steelers": {
       "teams": {
-        "Steelers": 27,
-        "Jaguars": 73
+        "Steelers": 28,
+        "Jaguars": 72
       },
       "eventTicker": "KXNFLGAME-26DEC14PITJAC"
     },
@@ -66,15 +66,15 @@
     },
     "Bears_Dolphins": {
       "teams": {
-        "Dolphins": 10,
-        "Bears": 90
+        "Dolphins": 9,
+        "Bears": 91
       },
       "eventTicker": "KXNFLGAME-26DEC13CHIMIA"
     },
     "Lions_Titans": {
       "teams": {
-        "Titans": 15,
-        "Lions": 85
+        "Titans": 14,
+        "Lions": 86
       },
       "eventTicker": "KXNFLGAME-26DEC13TENDET"
     },
@@ -101,8 +101,8 @@
     },
     "Patriots_Vikings": {
       "teams": {
-        "Patriots": 29,
-        "Vikings": 71
+        "Patriots": 28,
+        "Vikings": 72
       },
       "eventTicker": "KXNFLGAME-26DEC10MINNE"
     },
@@ -178,8 +178,8 @@
     },
     "Commanders_Titans": {
       "teams": {
-        "Commanders": 67,
-        "Titans": 33
+        "Commanders": 66,
+        "Titans": 34
       },
       "eventTicker": "KXNFLGAME-26DEC06WASTEN"
     },
