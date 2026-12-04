@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T06:21:20.462Z",
+  "updated": "2026-12-04T07:33:43.419Z",
   "verifiedThisRun": true,
   "gamesAttempted": 272,
   "gamesSucceeded": 272,
@@ -757,8 +757,8 @@
       "homeProb": 93.173
     },
     "401873104": {
-      "awayProb": 63.144999999999996,
-      "homeProb": 36.561
+      "awayProb": 61.028000000000006,
+      "homeProb": 38.661
     },
     "401873105": {
       "awayProb": 82.338,

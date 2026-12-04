@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T06:21:20.509Z",
+  "updated": "2026-12-04T07:33:43.466Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     13,
@@ -15,21 +15,17 @@
   "originalRecommendation": {
     "week": 13,
     "pick": {
-      "team": "Denver Broncos",
-      "prob": 91,
-      "source": "kalshi",
-      "opponent": "Miami Dolphins",
-      "crowdPct": 47.12,
-      "ev": 0.02166666666666673
+      "team": "Kansas City Chiefs",
+      "prob": 100,
+      "source": "final-result",
+      "opponent": "Los Angeles Rams"
     },
     "fullSeasonPlan": {
       "13": {
-        "team": "Denver Broncos",
-        "prob": 91,
-        "source": "kalshi",
-        "opponent": "Miami Dolphins",
-        "crowdPct": 47.12,
-        "ev": 0.02166666666666673
+        "team": "Kansas City Chiefs",
+        "prob": 100,
+        "source": "final-result",
+        "opponent": "Los Angeles Rams"
       },
       "14": {
         "team": "Chicago Bears",
@@ -39,10 +35,10 @@
         "crowdPct": null
       },
       "15": {
-        "team": "Kansas City Chiefs",
-        "prob": 86.86500000000001,
+        "team": "Green Bay Packers",
+        "prob": 86.518,
         "source": "powerindex",
-        "opponent": "New England Patriots",
+        "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "16": {
@@ -71,21 +67,17 @@
   "crowdAdjustedRecommendation": {
     "week": 13,
     "pick": {
-      "team": "Denver Broncos",
-      "prob": 91,
-      "source": "kalshi",
-      "opponent": "Miami Dolphins",
-      "crowdPct": 47.12,
-      "ev": 0.02166666666666673
+      "team": "Kansas City Chiefs",
+      "prob": 100,
+      "source": "final-result",
+      "opponent": "Los Angeles Rams"
     },
     "fullSeasonPlan": {
       "13": {
-        "team": "Denver Broncos",
-        "prob": 91,
-        "source": "kalshi",
-        "opponent": "Miami Dolphins",
-        "crowdPct": 47.12,
-        "ev": 0.02166666666666673
+        "team": "Kansas City Chiefs",
+        "prob": 100,
+        "source": "final-result",
+        "opponent": "Los Angeles Rams"
       },
       "14": {
         "team": "Chicago Bears",
@@ -95,10 +87,10 @@
         "crowdPct": null
       },
       "15": {
-        "team": "Kansas City Chiefs",
-        "prob": 86.86500000000001,
+        "team": "Green Bay Packers",
+        "prob": 86.518,
         "source": "powerindex",
-        "opponent": "New England Patriots",
+        "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "16": {
