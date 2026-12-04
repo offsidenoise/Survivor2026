@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T17:07:14.800Z",
+  "updated": "2026-12-04T20:21:20.845Z",
   "odds": {
     "Jaguars_Steelers": {
       "teams": {
@@ -10,15 +10,15 @@
     },
     "Bills_Packers": {
       "teams": {
-        "Packers": 41,
-        "Bills": 59
+        "Packers": 40,
+        "Bills": 60
       },
       "eventTicker": "KXNFLGAME-26DEC13BUFGB"
     },
     "Bengals_Chiefs": {
       "teams": {
-        "Chiefs": 49,
-        "Bengals": 51
+        "Chiefs": 50,
+        "Bengals": 50
       },
       "eventTicker": "KXNFLGAME-26DEC13KCCIN"
     },
@@ -31,8 +31,8 @@
     },
     "Giants_Seahawks": {
       "teams": {
-        "Seahawks": 74,
-        "Giants": 26
+        "Seahawks": 73,
+        "Giants": 27
       },
       "eventTicker": "KXNFLGAME-26DEC13NYGSEA"
     },
@@ -52,15 +52,15 @@
     },
     "Colts_Eagles": {
       "teams": {
-        "Eagles": 64,
-        "Colts": 36
+        "Eagles": 63,
+        "Colts": 37
       },
       "eventTicker": "KXNFLGAME-26DEC13INDPHI"
     },
     "Broncos_Jets": {
       "teams": {
-        "Jets": 39,
-        "Broncos": 61
+        "Jets": 38,
+        "Broncos": 62
       },
       "eventTicker": "KXNFLGAME-26DEC13DENNYJ"
     },
@@ -87,8 +87,8 @@
     },
     "Panthers_Saints": {
       "teams": {
-        "Saints": 29,
-        "Panthers": 71
+        "Saints": 28,
+        "Panthers": 72
       },
       "eventTicker": "KXNFLGAME-26DEC13NOCAR"
     },
@@ -108,8 +108,8 @@
     },
     "Cowboys_Seahawks": {
       "teams": {
-        "Seahawks": 72,
-        "Cowboys": 28
+        "Seahawks": 71,
+        "Cowboys": 29
       },
       "eventTicker": "KXNFLGAME-26DEC07DALSEA"
     },
@@ -157,8 +157,8 @@
     },
     "49ers_Giants": {
       "teams": {
-        "49ers": 72,
-        "Giants": 28
+        "49ers": 73,
+        "Giants": 27
       },
       "eventTicker": "KXNFLGAME-26DEC06SFNYG"
     },
@@ -171,8 +171,8 @@
     },
     "Falcons_Lions": {
       "teams": {
-        "Lions": 69,
-        "Falcons": 31
+        "Lions": 74,
+        "Falcons": 26
       },
       "eventTicker": "KXNFLGAME-26DEC06DETATL"
     },

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:33:43.466Z",
+  "updated": "2026-12-04T20:22:52.517Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     13,
@@ -29,35 +29,35 @@
       },
       "14": {
         "team": "Chicago Bears",
-        "prob": 90,
+        "prob": 91,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "15": {
         "team": "Green Bay Packers",
-        "prob": 86.518,
+        "prob": 86.506,
         "source": "powerindex",
         "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "16": {
         "team": "Detroit Lions",
-        "prob": 75.762,
+        "prob": 75.721,
         "source": "powerindex",
         "opponent": "New York Giants",
         "crowdPct": null
       },
       "17": {
         "team": "Buffalo Bills",
-        "prob": 90.425,
+        "prob": 90.324,
         "source": "powerindex",
         "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "18": {
         "team": "San Francisco 49ers",
-        "prob": 95.336,
+        "prob": 95.329,
         "source": "powerindex",
         "opponent": "Arizona Cardinals",
         "crowdPct": null
@@ -81,35 +81,35 @@
       },
       "14": {
         "team": "Chicago Bears",
-        "prob": 90,
+        "prob": 91,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "15": {
         "team": "Green Bay Packers",
-        "prob": 86.518,
+        "prob": 86.506,
         "source": "powerindex",
         "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "16": {
         "team": "Detroit Lions",
-        "prob": 75.762,
+        "prob": 75.721,
         "source": "powerindex",
         "opponent": "New York Giants",
         "crowdPct": null
       },
       "17": {
         "team": "Buffalo Bills",
-        "prob": 90.425,
+        "prob": 90.324,
         "source": "powerindex",
         "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "18": {
         "team": "San Francisco 49ers",
-        "prob": 95.336,
+        "prob": 95.329,
         "source": "powerindex",
         "opponent": "Arizona Cardinals",
         "crowdPct": null
