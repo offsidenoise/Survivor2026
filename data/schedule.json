@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:21:20.565Z",
+  "updated": "2026-12-05T06:12:18.247Z",
   "season": 2026,
   "currentWeek": 13,
   "weeks": {
@@ -4036,7 +4036,7 @@
           "espnOdds": {
             "details": "DET -6.5",
             "overUnder": 53.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4063,8 +4063,8 @@
           },
           "espnOdds": {
             "details": "CHI -3",
-            "overUnder": 44.5,
-            "provider": "Draft Kings",
+            "overUnder": 43.5,
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4091,8 +4091,8 @@
           },
           "espnOdds": {
             "details": "CIN -7",
-            "overUnder": 41.5,
-            "provider": "Draft Kings",
+            "overUnder": 40.5,
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4120,7 +4120,7 @@
           "espnOdds": {
             "details": "WSH -3.5",
             "overUnder": 43.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4148,7 +4148,7 @@
           "espnOdds": {
             "details": "GB -5.5",
             "overUnder": 43.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4174,9 +4174,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
           },
           "espnOdds": {
-            "details": "SF -7",
+            "details": "SF -6.5",
             "overUnder": 46.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4204,7 +4204,7 @@
           "espnOdds": {
             "details": "TB -6",
             "overUnder": 41.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4232,7 +4232,7 @@
           "espnOdds": {
             "details": "DEN -16.5",
             "overUnder": 36.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4258,9 +4258,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png"
           },
           "espnOdds": {
-            "details": "PHI -4.5",
+            "details": "PHI -3.5",
             "overUnder": 37.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4288,7 +4288,7 @@
           "espnOdds": {
             "details": "MIN -7",
             "overUnder": 44.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4316,7 +4316,7 @@
           "espnOdds": {
             "details": "BUF -8.5",
             "overUnder": 44.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4342,9 +4342,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png"
           },
           "espnOdds": {
-            "details": "HOU -2.5",
+            "details": "HOU -1.5",
             "overUnder": 37.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4372,7 +4372,7 @@
           "espnOdds": {
             "details": "SEA -6.5",
             "overUnder": 51.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4404,7 +4404,7 @@
           "espnOdds": {
             "details": "MIN -6",
             "overUnder": 38.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4432,7 +4432,7 @@
           "espnOdds": {
             "details": "KC -1.5",
             "overUnder": 48.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4460,7 +4460,7 @@
           "espnOdds": {
             "details": "CLE -1.5",
             "overUnder": 40.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4488,7 +4488,7 @@
           "espnOdds": {
             "details": "DET -12.5",
             "overUnder": 55.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4516,7 +4516,7 @@
           "espnOdds": {
             "details": "CHI -15.5",
             "overUnder": 44.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4544,7 +4544,7 @@
           "espnOdds": {
             "details": "DEN -3.5",
             "overUnder": 42.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4572,7 +4572,7 @@
           "espnOdds": {
             "details": "PHI -3.5",
             "overUnder": 42.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4600,7 +4600,7 @@
           "espnOdds": {
             "details": "HOU -2.5",
             "overUnder": 46.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4628,7 +4628,7 @@
           "espnOdds": {
             "details": "CAR -6.5",
             "overUnder": 44.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4656,7 +4656,7 @@
           "espnOdds": {
             "details": "BAL -1.5",
             "overUnder": 43.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4684,7 +4684,7 @@
           "espnOdds": {
             "details": "LV -3",
             "overUnder": 42.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4712,7 +4712,7 @@
           "espnOdds": {
             "details": "SF -3.5",
             "overUnder": null,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4739,8 +4739,8 @@
           },
           "espnOdds": {
             "details": "SEA -7",
-            "overUnder": 41.5,
-            "provider": "Draft Kings",
+            "overUnder": 42.5,
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4768,7 +4768,7 @@
           "espnOdds": {
             "details": "BUF -3",
             "overUnder": 46.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }
@@ -4796,7 +4796,7 @@
           "espnOdds": {
             "details": "JAX -7",
             "overUnder": 42.5,
-            "provider": "Draft Kings",
+            "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
           }

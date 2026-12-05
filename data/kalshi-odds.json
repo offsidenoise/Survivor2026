@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T06:05:21.368Z",
+  "updated": "2026-12-05T06:12:18.432Z",
   "odds": {
     "Jaguars_Steelers": {
       "teams": {
@@ -38,8 +38,8 @@
     },
     "Chargers_Raiders": {
       "teams": {
-        "Raiders": 62,
-        "Chargers": 38
+        "Raiders": 63,
+        "Chargers": 37
       },
       "eventTicker": "KXNFLGAME-26DEC13LACLV"
     },
@@ -73,8 +73,8 @@
     },
     "Lions_Titans": {
       "teams": {
-        "Titans": 15,
-        "Lions": 85
+        "Titans": 16,
+        "Lions": 84
       },
       "eventTicker": "KXNFLGAME-26DEC13TENDET"
     },

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:22:52.517Z",
+  "updated": "2026-12-05T06:13:21.555Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     13,
@@ -29,7 +29,7 @@
       },
       "14": {
         "team": "Chicago Bears",
-        "prob": 91,
+        "prob": 90,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
@@ -81,7 +81,7 @@
       },
       "14": {
         "team": "Chicago Bears",
-        "prob": 91,
+        "prob": 90,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
