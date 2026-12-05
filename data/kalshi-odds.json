@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-05T19:54:37.291Z",
+  "updated": "2026-12-05T22:27:06.387Z",
   "odds": {
     "Jaguars_Steelers": {
       "teams": {
-        "Steelers": 28,
-        "Jaguars": 72
+        "Steelers": 29,
+        "Jaguars": 71
       },
       "eventTicker": "KXNFLGAME-26DEC14PITJAC"
     },
@@ -17,8 +17,8 @@
     },
     "Bengals_Chiefs": {
       "teams": {
-        "Chiefs": 50,
-        "Bengals": 50
+        "Chiefs": 51,
+        "Bengals": 49
       },
       "eventTicker": "KXNFLGAME-26DEC13KCCIN"
     },
@@ -59,15 +59,15 @@
     },
     "Broncos_Jets": {
       "teams": {
-        "Jets": 39,
-        "Broncos": 61
+        "Jets": 38,
+        "Broncos": 62
       },
       "eventTicker": "KXNFLGAME-26DEC13DENNYJ"
     },
     "Bears_Dolphins": {
       "teams": {
-        "Dolphins": 10,
-        "Bears": 90
+        "Dolphins": 9,
+        "Bears": 91
       },
       "eventTicker": "KXNFLGAME-26DEC13CHIMIA"
     },
@@ -80,8 +80,8 @@
     },
     "Browns_Falcons": {
       "teams": {
-        "Browns": 52,
-        "Falcons": 48
+        "Browns": 53,
+        "Falcons": 47
       },
       "eventTicker": "KXNFLGAME-26DEC13ATLCLE"
     },
@@ -94,22 +94,22 @@
     },
     "Buccaneers_Ravens": {
       "teams": {
-        "Buccaneers": 45,
-        "Ravens": 55
+        "Buccaneers": 44,
+        "Ravens": 56
       },
       "eventTicker": "KXNFLGAME-26DEC13TBBAL"
     },
     "Patriots_Vikings": {
       "teams": {
-        "Patriots": 28,
-        "Vikings": 72
+        "Patriots": 29,
+        "Vikings": 71
       },
       "eventTicker": "KXNFLGAME-26DEC10MINNE"
     },
     "Cowboys_Seahawks": {
       "teams": {
-        "Seahawks": 72,
-        "Cowboys": 28
+        "Seahawks": 73,
+        "Cowboys": 27
       },
       "eventTicker": "KXNFLGAME-26DEC07DALSEA"
     },
@@ -157,8 +157,8 @@
     },
     "49ers_Giants": {
       "teams": {
-        "49ers": 72,
-        "Giants": 28
+        "49ers": 74,
+        "Giants": 26
       },
       "eventTicker": "KXNFLGAME-26DEC06SFNYG"
     },
