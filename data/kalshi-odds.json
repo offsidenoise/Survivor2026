@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-05T06:12:18.432Z",
+  "updated": "2026-12-05T15:31:06.648Z",
   "odds": {
     "Jaguars_Steelers": {
       "teams": {
-        "Steelers": 28,
-        "Jaguars": 72
+        "Steelers": 27,
+        "Jaguars": 73
       },
       "eventTicker": "KXNFLGAME-26DEC14PITJAC"
     },
     "Bills_Packers": {
       "teams": {
-        "Packers": 40,
-        "Bills": 60
+        "Packers": 41,
+        "Bills": 59
       },
       "eventTicker": "KXNFLGAME-26DEC13BUFGB"
     },
@@ -24,8 +24,8 @@
     },
     "49ers_Rams": {
       "teams": {
-        "49ers": 66,
-        "Rams": 34
+        "49ers": 65,
+        "Rams": 35
       },
       "eventTicker": "KXNFLGAME-26DEC13LARSF"
     },
@@ -52,15 +52,15 @@
     },
     "Colts_Eagles": {
       "teams": {
-        "Eagles": 64,
-        "Colts": 36
+        "Eagles": 63,
+        "Colts": 37
       },
       "eventTicker": "KXNFLGAME-26DEC13INDPHI"
     },
     "Broncos_Jets": {
       "teams": {
-        "Jets": 38,
-        "Broncos": 62
+        "Jets": 39,
+        "Broncos": 61
       },
       "eventTicker": "KXNFLGAME-26DEC13DENNYJ"
     },
@@ -73,8 +73,8 @@
     },
     "Lions_Titans": {
       "teams": {
-        "Titans": 16,
-        "Lions": 84
+        "Titans": 15,
+        "Lions": 85
       },
       "eventTicker": "KXNFLGAME-26DEC13TENDET"
     },
@@ -94,8 +94,8 @@
     },
     "Buccaneers_Ravens": {
       "teams": {
-        "Buccaneers": 44,
-        "Ravens": 56
+        "Buccaneers": 45,
+        "Ravens": 55
       },
       "eventTicker": "KXNFLGAME-26DEC13TBBAL"
     },
@@ -108,8 +108,8 @@
     },
     "Cowboys_Seahawks": {
       "teams": {
-        "Seahawks": 72,
-        "Cowboys": 28
+        "Seahawks": 71,
+        "Cowboys": 29
       },
       "eventTicker": "KXNFLGAME-26DEC07DALSEA"
     },
