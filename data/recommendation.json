@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T15:31:04.518Z",
+  "updated": "2026-12-06T23:58:14.702Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     13,
@@ -15,17 +15,17 @@
   "originalRecommendation": {
     "week": 13,
     "pick": {
-      "team": "Kansas City Chiefs",
+      "team": "Tampa Bay Buccaneers",
       "prob": 100,
       "source": "final-result",
-      "opponent": "Los Angeles Rams"
+      "opponent": "Los Angeles Chargers"
     },
     "fullSeasonPlan": {
       "13": {
-        "team": "Kansas City Chiefs",
+        "team": "Tampa Bay Buccaneers",
         "prob": 100,
         "source": "final-result",
-        "opponent": "Los Angeles Rams"
+        "opponent": "Los Angeles Chargers"
       },
       "14": {
         "team": "Chicago Bears",
@@ -35,10 +35,10 @@
         "crowdPct": null
       },
       "15": {
-        "team": "Green Bay Packers",
-        "prob": 86.506,
+        "team": "Kansas City Chiefs",
+        "prob": 86.919,
         "source": "powerindex",
-        "opponent": "Miami Dolphins",
+        "opponent": "New England Patriots",
         "crowdPct": null
       },
       "16": {
@@ -67,17 +67,17 @@
   "crowdAdjustedRecommendation": {
     "week": 13,
     "pick": {
-      "team": "Kansas City Chiefs",
+      "team": "Tampa Bay Buccaneers",
       "prob": 100,
       "source": "final-result",
-      "opponent": "Los Angeles Rams"
+      "opponent": "Los Angeles Chargers"
     },
     "fullSeasonPlan": {
       "13": {
-        "team": "Kansas City Chiefs",
+        "team": "Tampa Bay Buccaneers",
         "prob": 100,
         "source": "final-result",
-        "opponent": "Los Angeles Rams"
+        "opponent": "Los Angeles Chargers"
       },
       "14": {
         "team": "Chicago Bears",
@@ -87,10 +87,10 @@
         "crowdPct": null
       },
       "15": {
-        "team": "Green Bay Packers",
-        "prob": 86.506,
+        "team": "Kansas City Chiefs",
+        "prob": 86.919,
         "source": "powerindex",
-        "opponent": "Miami Dolphins",
+        "opponent": "New England Patriots",
         "crowdPct": null
       },
       "16": {
