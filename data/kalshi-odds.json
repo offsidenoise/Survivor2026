@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T07:07:27.621Z",
+  "updated": "2026-12-07T11:36:46.568Z",
   "odds": {
     "Jaguars_Steelers": {
       "teams": {
@@ -31,8 +31,8 @@
     },
     "Giants_Seahawks": {
       "teams": {
-        "Seahawks": 71,
-        "Giants": 29
+        "Seahawks": 72,
+        "Giants": 28
       },
       "eventTicker": "KXNFLGAME-26DEC13NYGSEA"
     },
@@ -52,8 +52,8 @@
     },
     "Colts_Eagles": {
       "teams": {
-        "Eagles": 63,
-        "Colts": 37
+        "Eagles": 62,
+        "Colts": 38
       },
       "eventTicker": "KXNFLGAME-26DEC13INDPHI"
     },
