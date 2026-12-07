@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-06T23:56:58.151Z",
+  "updated": "2026-12-07T02:10:45.145Z",
   "odds": {
     "Jaguars_Steelers": {
       "teams": {
-        "Steelers": 28,
-        "Jaguars": 72
+        "Steelers": 29,
+        "Jaguars": 71
       },
       "eventTicker": "KXNFLGAME-26DEC14PITJAC"
     },
     "Bills_Packers": {
       "teams": {
-        "Packers": 44,
-        "Bills": 56
+        "Packers": 43,
+        "Bills": 57
       },
       "eventTicker": "KXNFLGAME-26DEC13BUFGB"
     },
@@ -24,22 +24,22 @@
     },
     "49ers_Rams": {
       "teams": {
-        "49ers": 67,
-        "Rams": 33
+        "49ers": 66,
+        "Rams": 34
       },
       "eventTicker": "KXNFLGAME-26DEC13LARSF"
     },
     "Giants_Seahawks": {
       "teams": {
-        "Seahawks": 73,
-        "Giants": 27
+        "Seahawks": 72,
+        "Giants": 28
       },
       "eventTicker": "KXNFLGAME-26DEC13NYGSEA"
     },
     "Chargers_Raiders": {
       "teams": {
-        "Raiders": 63,
-        "Chargers": 37
+        "Raiders": 64,
+        "Chargers": 36
       },
       "eventTicker": "KXNFLGAME-26DEC13LACLV"
     },
@@ -52,22 +52,22 @@
     },
     "Colts_Eagles": {
       "teams": {
-        "Eagles": 66,
-        "Colts": 34
+        "Eagles": 64,
+        "Colts": 36
       },
       "eventTicker": "KXNFLGAME-26DEC13INDPHI"
     },
     "Broncos_Jets": {
       "teams": {
-        "Jets": 35,
-        "Broncos": 65
+        "Jets": 36,
+        "Broncos": 64
       },
       "eventTicker": "KXNFLGAME-26DEC13DENNYJ"
     },
     "Bears_Dolphins": {
       "teams": {
-        "Dolphins": 10,
-        "Bears": 90
+        "Dolphins": 9,
+        "Bears": 91
       },
       "eventTicker": "KXNFLGAME-26DEC13CHIMIA"
     },
@@ -80,8 +80,8 @@
     },
     "Browns_Falcons": {
       "teams": {
-        "Browns": 64,
-        "Falcons": 36
+        "Browns": 65,
+        "Falcons": 35
       },
       "eventTicker": "KXNFLGAME-26DEC13ATLCLE"
     },
@@ -101,8 +101,8 @@
     },
     "Patriots_Vikings": {
       "teams": {
-        "Patriots": 30,
-        "Vikings": 70
+        "Patriots": 32,
+        "Vikings": 68
       },
       "eventTicker": "KXNFLGAME-26DEC10MINNE"
     },
@@ -115,38 +115,10 @@
     },
     "Steelers_Texans": {
       "teams": {
-        "Steelers": 46,
-        "Texans": 54
+        "Steelers": 45,
+        "Texans": 55
       },
       "eventTicker": "KXNFLGAME-26DEC06HOUPIT"
-    },
-    "Bills_Patriots": {
-      "teams": {
-        "Patriots": 28,
-        "Bills": 72
-      },
-      "eventTicker": "KXNFLGAME-26DEC06BUFNE"
-    },
-    "Panthers_Vikings": {
-      "teams": {
-        "Vikings": 99,
-        "Panthers": 1
-      },
-      "eventTicker": "KXNFLGAME-26DEC06CARMIN"
-    },
-    "Broncos_Dolphins": {
-      "teams": {
-        "Dolphins": 1,
-        "Broncos": 99
-      },
-      "eventTicker": "KXNFLGAME-26DEC06MIADEN"
-    },
-    "Cardinals_Eagles": {
-      "teams": {
-        "Eagles": 37,
-        "Cardinals": 63
-      },
-      "eventTicker": "KXNFLGAME-26DEC06PHIARI"
     }
   },
   "unmapped": []
