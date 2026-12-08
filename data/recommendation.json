@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T07:08:43.113Z",
+  "updated": "2026-12-08T17:44:08.411Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     13,
@@ -11,7 +11,7 @@
   ],
   "powerIndexHealthy": true,
   "yahooCrowdHealthy": true,
-  "evHealthy": true,
+  "evHealthy": false,
   "originalRecommendation": {
     "week": 13,
     "pick": {
@@ -35,31 +35,31 @@
         "crowdPct": null
       },
       "15": {
-        "team": "Kansas City Chiefs",
-        "prob": 86.919,
-        "source": "powerindex",
-        "opponent": "New England Patriots",
+        "team": "Green Bay Packers",
+        "prob": 85,
+        "source": "kalshi",
+        "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "16": {
         "team": "Detroit Lions",
-        "prob": 75.721,
+        "prob": 75.452,
         "source": "powerindex",
         "opponent": "New York Giants",
         "crowdPct": null
       },
       "17": {
-        "team": "Buffalo Bills",
-        "prob": 90.324,
+        "team": "San Francisco 49ers",
+        "prob": 92.352,
         "source": "powerindex",
-        "opponent": "Miami Dolphins",
+        "opponent": "Philadelphia Eagles",
         "crowdPct": null
       },
       "18": {
-        "team": "San Francisco 49ers",
-        "prob": 95.329,
+        "team": "Kansas City Chiefs",
+        "prob": 92.917,
         "source": "powerindex",
-        "opponent": "Arizona Cardinals",
+        "opponent": "Las Vegas Raiders",
         "crowdPct": null
       }
     }
@@ -87,31 +87,31 @@
         "crowdPct": null
       },
       "15": {
-        "team": "Kansas City Chiefs",
-        "prob": 86.919,
-        "source": "powerindex",
-        "opponent": "New England Patriots",
+        "team": "Green Bay Packers",
+        "prob": 85,
+        "source": "kalshi",
+        "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "16": {
         "team": "Detroit Lions",
-        "prob": 75.721,
+        "prob": 75.452,
         "source": "powerindex",
         "opponent": "New York Giants",
         "crowdPct": null
       },
       "17": {
-        "team": "Buffalo Bills",
-        "prob": 90.324,
+        "team": "San Francisco 49ers",
+        "prob": 92.352,
         "source": "powerindex",
-        "opponent": "Miami Dolphins",
+        "opponent": "Philadelphia Eagles",
         "crowdPct": null
       },
       "18": {
-        "team": "San Francisco 49ers",
-        "prob": 95.329,
+        "team": "Kansas City Chiefs",
+        "prob": 92.917,
         "source": "powerindex",
-        "opponent": "Arizona Cardinals",
+        "opponent": "Las Vegas Raiders",
         "crowdPct": null
       }
     }

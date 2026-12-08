@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-07T07:08:43.053Z",
+  "updated": "2026-12-08T17:44:08.368Z",
   "verifiedThisRun": true,
   "gamesAttempted": 272,
-  "gamesSucceeded": 272,
+  "gamesSucceeded": 270,
   "predictions": {
     "401872656": {
       "awayProb": 38.578,
@@ -540,10 +540,6 @@
       "awayProb": 43.052,
       "homeProb": 56.602
     },
-    "401873050": {
-      "awayProb": 37.134,
-      "homeProb": 62.568
-    },
     "401873051": {
       "awayProb": 65.613,
       "homeProb": 34.113
@@ -583,10 +579,6 @@
     "401873060": {
       "awayProb": 44.446999999999996,
       "homeProb": 55.196
-    },
-    "401873061": {
-      "awayProb": 87.249,
-      "homeProb": 12.649
     },
     "401873062": {
       "awayProb": 74.206,
@@ -773,324 +765,324 @@
       "homeProb": 53.013
     },
     "401873108": {
-      "awayProb": 41.467,
-      "homeProb": 58.199999999999996
+      "awayProb": 40.355000000000004,
+      "homeProb": 59.321
     },
     "401873109": {
-      "awayProb": 72.359,
-      "homeProb": 27.42
+      "awayProb": 69.42,
+      "homeProb": 30.336999999999996
     },
     "401873110": {
-      "awayProb": 54.388000000000005,
-      "homeProb": 45.248
+      "awayProb": 40.081,
+      "homeProb": 59.597
     },
     "401873111": {
-      "awayProb": 87.702,
-      "homeProb": 12.2
+      "awayProb": 88.73400000000001,
+      "homeProb": 11.176
     },
     "401873112": {
-      "awayProb": 69.915,
-      "homeProb": 29.845
+      "awayProb": 70.37400000000001,
+      "homeProb": 29.39
     },
     "401873113": {
-      "awayProb": 62.698,
-      "homeProb": 37.004
+      "awayProb": 63.162,
+      "homeProb": 36.545
     },
     "401873114": {
-      "awayProb": 53.410999999999994,
-      "homeProb": 46.217999999999996
+      "awayProb": 52.410000000000004,
+      "homeProb": 47.21
     },
     "401873115": {
-      "awayProb": 28.333000000000002,
-      "homeProb": 71.439
+      "awayProb": 28.260999999999996,
+      "homeProb": 71.512
     },
     "401873116": {
-      "awayProb": 61.91799999999999,
-      "homeProb": 37.779
+      "awayProb": 61.338,
+      "homeProb": 38.354
     },
     "401873117": {
-      "awayProb": 13.771,
-      "homeProb": 86.118
+      "awayProb": 13.969000000000001,
+      "homeProb": 85.919
     },
     "401873118": {
-      "awayProb": 62.427,
-      "homeProb": 37.274
+      "awayProb": 62.124,
+      "homeProb": 37.574000000000005
     },
     "401873119": {
-      "awayProb": 53.19199999999999,
-      "homeProb": 46.434999999999995
+      "awayProb": 56.87799999999999,
+      "homeProb": 42.778
     },
     "401873120": {
-      "awayProb": 36.775999999999996,
-      "homeProb": 62.929
+      "awayProb": 35.150999999999996,
+      "homeProb": 64.567
     },
     "401873121": {
-      "awayProb": 25.2,
-      "homeProb": 74.59700000000001
+      "awayProb": 21.729000000000003,
+      "homeProb": 78.096
     },
     "401873122": {
-      "awayProb": 62.44499999999999,
-      "homeProb": 37.256
+      "awayProb": 59.388,
+      "homeProb": 40.288000000000004
     },
     "401873123": {
-      "awayProb": 33.353,
-      "homeProb": 66.379
+      "awayProb": 33.225,
+      "homeProb": 66.508
     },
     "401873124": {
-      "awayProb": 86.668,
-      "homeProb": 13.225999999999999
+      "awayProb": 85.967,
+      "homeProb": 13.921
     },
     "401873125": {
-      "awayProb": 75.241,
-      "homeProb": 24.562
+      "awayProb": 80.444,
+      "homeProb": 19.401
     },
     "401873126": {
-      "awayProb": 38.876,
-      "homeProb": 60.812
+      "awayProb": 42.046,
+      "homeProb": 57.617
     },
     "401873127": {
-      "awayProb": 32.156,
-      "homeProb": 67.585
+      "awayProb": 28.267999999999997,
+      "homeProb": 71.505
     },
     "401873128": {
-      "awayProb": 26.645999999999997,
-      "homeProb": 73.14
+      "awayProb": 27.386,
+      "homeProb": 72.394
     },
     "401873129": {
-      "awayProb": 67.514,
-      "homeProb": 32.227
+      "awayProb": 62.631,
+      "homeProb": 37.071
     },
     "401873130": {
-      "awayProb": 26.684,
-      "homeProb": 73.102
+      "awayProb": 29.671999999999997,
+      "homeProb": 70.089
     },
     "401873131": {
-      "awayProb": 58.733000000000004,
-      "homeProb": 40.938
+      "awayProb": 53.913999999999994,
+      "homeProb": 45.719
     },
     "401873132": {
-      "awayProb": 57.519,
-      "homeProb": 42.142
+      "awayProb": 54.287,
+      "homeProb": 45.349000000000004
     },
     "401873133": {
-      "awayProb": 13.386000000000001,
-      "homeProb": 86.506
+      "awayProb": 11.943,
+      "homeProb": 87.961
     },
     "401873134": {
-      "awayProb": 21.956999999999997,
-      "homeProb": 77.866
+      "awayProb": 21.923000000000002,
+      "homeProb": 77.901
     },
     "401873135": {
-      "awayProb": 66.16300000000001,
-      "homeProb": 33.567
+      "awayProb": 60.519,
+      "homeProb": 39.166000000000004
     },
     "401873136": {
-      "awayProb": 32.977000000000004,
-      "homeProb": 66.758
+      "awayProb": 29.395,
+      "homeProb": 70.369
     },
     "401873137": {
-      "awayProb": 81.72399999999999,
-      "homeProb": 18.131
+      "awayProb": 82.05799999999999,
+      "homeProb": 17.8
     },
     "401873138": {
-      "awayProb": 50.251000000000005,
-      "homeProb": 49.352000000000004
+      "awayProb": 49.202,
+      "homeProb": 50.403
     },
     "401873139": {
-      "awayProb": 12.975999999999999,
-      "homeProb": 86.919
+      "awayProb": 14.041,
+      "homeProb": 85.846
     },
     "401873140": {
-      "awayProb": 72.452,
-      "homeProb": 27.328999999999997
+      "awayProb": 74.375,
+      "homeProb": 25.421
     },
     "401873141": {
-      "awayProb": 36.207,
-      "homeProb": 63.502
+      "awayProb": 34.268,
+      "homeProb": 65.456
     },
     "401873142": {
-      "awayProb": 61.36000000000001,
-      "homeProb": 38.332
+      "awayProb": 57.067,
+      "homeProb": 42.591
     },
     "401873143": {
-      "awayProb": 55.583000000000006,
-      "homeProb": 44.063
+      "awayProb": 50.483999999999995,
+      "homeProb": 49.122
     },
     "401873144": {
-      "awayProb": 33.499,
-      "homeProb": 66.232
+      "awayProb": 34.821000000000005,
+      "homeProb": 64.899
     },
     "401873145": {
-      "awayProb": 74.528,
-      "homeProb": 25.269000000000002
+      "awayProb": 72.467,
+      "homeProb": 27.313
     },
     "401873146": {
-      "awayProb": 71.28999999999999,
-      "homeProb": 28.481
+      "awayProb": 74.199,
+      "homeProb": 25.596000000000004
     },
     "401873147": {
-      "awayProb": 30.188,
-      "homeProb": 69.57
+      "awayProb": 27.74,
+      "homeProb": 72.03699999999999
     },
     "401873148": {
-      "awayProb": 29.266,
-      "homeProb": 70.499
+      "awayProb": 28.377999999999997,
+      "homeProb": 71.394
     },
     "401873149": {
-      "awayProb": 30.233999999999998,
-      "homeProb": 69.523
+      "awayProb": 34.403,
+      "homeProb": 65.321
     },
     "401873150": {
-      "awayProb": 66.672,
-      "homeProb": 33.062000000000005
+      "awayProb": 67.496,
+      "homeProb": 32.245000000000005
     },
     "401873151": {
-      "awayProb": 52.86300000000001,
-      "homeProb": 46.761
+      "awayProb": 54.714,
+      "homeProb": 44.925
     },
     "401873152": {
-      "awayProb": 53.64,
-      "homeProb": 45.989999999999995
+      "awayProb": 53.87,
+      "homeProb": 45.762
     },
     "401873153": {
-      "awayProb": 54.949999999999996,
-      "homeProb": 44.690999999999995
+      "awayProb": 54.973000000000006,
+      "homeProb": 44.668
     },
     "401873154": {
-      "awayProb": 58.882999999999996,
-      "homeProb": 40.788999999999994
+      "awayProb": 59.443,
+      "homeProb": 40.233999999999995
     },
     "401873155": {
-      "awayProb": 24.086,
-      "homeProb": 75.721
+      "awayProb": 24.352999999999998,
+      "homeProb": 75.452
     },
     "401873156": {
-      "awayProb": 20.471,
-      "homeProb": 79.365
+      "awayProb": 22.581,
+      "homeProb": 77.237
     },
     "401873157": {
-      "awayProb": 64.224,
-      "homeProb": 35.491
+      "awayProb": 62.509,
+      "homeProb": 37.193
     },
     "401873158": {
-      "awayProb": 81.309,
-      "homeProb": 18.542
+      "awayProb": 80.329,
+      "homeProb": 19.514
     },
     "401873159": {
-      "awayProb": 64.173,
-      "homeProb": 35.542
+      "awayProb": 63.666999999999994,
+      "homeProb": 36.043
     },
     "401873160": {
-      "awayProb": 21.481,
-      "homeProb": 78.346
+      "awayProb": 21.315,
+      "homeProb": 78.514
     },
     "401873161": {
-      "awayProb": 90.324,
-      "homeProb": 9.599
+      "awayProb": 89.924,
+      "homeProb": 9.995
     },
     "401873162": {
-      "awayProb": 63.617000000000004,
-      "homeProb": 36.092999999999996
+      "awayProb": 54.916,
+      "homeProb": 44.724000000000004
     },
     "401873163": {
-      "awayProb": 73.154,
-      "homeProb": 26.632
+      "awayProb": 72.709,
+      "homeProb": 27.073000000000004
     },
     "401873164": {
-      "awayProb": 45.091,
-      "homeProb": 54.547000000000004
+      "awayProb": 46.695,
+      "homeProb": 52.93
     },
     "401873165": {
-      "awayProb": 29.433999999999997,
-      "homeProb": 70.329
+      "awayProb": 32.440000000000005,
+      "homeProb": 67.29899999999999
     },
     "401873166": {
-      "awayProb": 77.551,
-      "homeProb": 22.27
+      "awayProb": 74.8,
+      "homeProb": 24.999
     },
     "401873167": {
-      "awayProb": 63.531000000000006,
-      "homeProb": 36.178
+      "awayProb": 66.09,
+      "homeProb": 33.64
     },
     "401873168": {
-      "awayProb": 53.699,
-      "homeProb": 45.932
+      "awayProb": 53.107000000000006,
+      "homeProb": 46.519
     },
     "401873169": {
-      "awayProb": 44.436,
-      "homeProb": 55.206999999999994
+      "awayProb": 41.52,
+      "homeProb": 58.146
     },
     "401873170": {
-      "awayProb": 9.145,
-      "homeProb": 90.782
+      "awayProb": 7.587000000000001,
+      "homeProb": 92.352
     },
     "401873171": {
-      "awayProb": 49.905,
-      "homeProb": 49.696
+      "awayProb": 48.882999999999996,
+      "homeProb": 50.724000000000004
     },
     "401873172": {
-      "awayProb": 29.520000000000003,
-      "homeProb": 70.243
+      "awayProb": 26.854,
+      "homeProb": 72.92999999999999
     },
     "401873173": {
-      "awayProb": 51.559,
-      "homeProb": 48.055
+      "awayProb": 52.577,
+      "homeProb": 47.044999999999995
     },
     "401873174": {
-      "awayProb": 10.462,
-      "homeProb": 89.454
+      "awayProb": 14.449000000000002,
+      "homeProb": 85.435
     },
     "401873175": {
-      "awayProb": 60.540000000000006,
-      "homeProb": 39.146
+      "awayProb": 57.774,
+      "homeProb": 41.888999999999996
     },
     "401873176": {
-      "awayProb": 55.010000000000005,
-      "homeProb": 44.632
+      "awayProb": 53.37499999999999,
+      "homeProb": 46.253
     },
     "401873177": {
-      "awayProb": 76.776,
-      "homeProb": 23.039
+      "awayProb": 76.73100000000001,
+      "homeProb": 23.083000000000002
     },
     "401873178": {
-      "awayProb": 6.976,
-      "homeProb": 92.96799999999999
+      "awayProb": 7.026000000000001,
+      "homeProb": 92.917
     },
     "401873179": {
-      "awayProb": 25.738,
-      "homeProb": 74.055
+      "awayProb": 24.304000000000002,
+      "homeProb": 75.50099999999999
     },
     "401873180": {
-      "awayProb": 24.801000000000002,
-      "homeProb": 74.99900000000001
+      "awayProb": 21.43,
+      "homeProb": 78.398
     },
     "401873181": {
-      "awayProb": 13.073,
-      "homeProb": 86.822
+      "awayProb": 13.991000000000001,
+      "homeProb": 85.897
     },
     "401873182": {
-      "awayProb": 37.754,
-      "homeProb": 61.943000000000005
+      "awayProb": 33.511,
+      "homeProb": 66.22
     },
     "401873183": {
-      "awayProb": 66.486,
-      "homeProb": 33.245999999999995
+      "awayProb": 64.361,
+      "homeProb": 35.355
     },
     "401873184": {
-      "awayProb": 95.329,
-      "homeProb": 4.634
+      "awayProb": 95.216,
+      "homeProb": 4.746
     },
     "401873185": {
-      "awayProb": 37.589,
-      "homeProb": 62.109
+      "awayProb": 40.351,
+      "homeProb": 59.325
     },
     "401873186": {
-      "awayProb": 71.706,
-      "homeProb": 28.069
+      "awayProb": 70.122,
+      "homeProb": 29.64
     },
     "401873187": {
-      "awayProb": 17.877000000000002,
-      "homeProb": 81.98
+      "awayProb": 17.505000000000003,
+      "homeProb": 82.355
     }
   }
 }
