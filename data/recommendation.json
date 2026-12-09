@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:44:08.411Z",
+  "updated": "2026-12-09T03:17:27.427Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     13,
@@ -36,7 +36,7 @@
       },
       "15": {
         "team": "Green Bay Packers",
-        "prob": 85,
+        "prob": 90,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
@@ -88,7 +88,7 @@
       },
       "15": {
         "team": "Green Bay Packers",
-        "prob": 85,
+        "prob": 90,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
