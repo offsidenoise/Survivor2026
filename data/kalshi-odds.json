@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T03:16:30.002Z",
+  "updated": "2026-12-09T07:04:20.846Z",
   "odds": {
     "Chiefs_Patriots": {
       "teams": {
@@ -24,15 +24,15 @@
     },
     "Cowboys_Rams": {
       "teams": {
-        "Rams": 72,
-        "Cowboys": 28
+        "Rams": 71,
+        "Cowboys": 29
       },
       "eventTicker": "KXNFLGAME-26DEC20DALLAR"
     },
     "Cardinals_Jets": {
       "teams": {
-        "Jets": 61,
-        "Cardinals": 39
+        "Jets": 60,
+        "Cardinals": 40
       },
       "eventTicker": "KXNFLGAME-26DEC20NYJARI"
     },
@@ -66,8 +66,8 @@
     },
     "Bengals_Panthers": {
       "teams": {
-        "Bengals": 63,
-        "Panthers": 37
+        "Bengals": 62,
+        "Panthers": 38
       },
       "eventTicker": "KXNFLGAME-26DEC20CINCAR"
     },
@@ -80,8 +80,8 @@
     },
     "Jaguars_Texans": {
       "teams": {
-        "Jaguars": 53,
-        "Texans": 47
+        "Jaguars": 52,
+        "Texans": 48
       },
       "eventTicker": "KXNFLGAME-26DEC20JACHOU"
     },
@@ -206,8 +206,8 @@
     },
     "Buccaneers_Ravens": {
       "teams": {
-        "Buccaneers": 45,
-        "Ravens": 55
+        "Buccaneers": 46,
+        "Ravens": 54
       },
       "eventTicker": "KXNFLGAME-26DEC13TBBAL"
     },
