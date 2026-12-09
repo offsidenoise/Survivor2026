@@ -1,8 +1,7 @@
 {
-  "updated": "2026-12-09T03:17:27.427Z",
+  "updated": "2026-12-09T20:01:30.438Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
-    13,
     14,
     15,
     16,
@@ -11,28 +10,25 @@
   ],
   "powerIndexHealthy": true,
   "yahooCrowdHealthy": true,
-  "evHealthy": false,
+  "evHealthy": true,
   "originalRecommendation": {
-    "week": 13,
+    "week": 14,
     "pick": {
-      "team": "New England Patriots",
-      "prob": 100,
-      "source": "final-result",
-      "opponent": "Buffalo Bills"
+      "team": "Chicago Bears",
+      "prob": 92,
+      "source": "kalshi",
+      "opponent": "Miami Dolphins",
+      "crowdPct": 42.31,
+      "ev": 0.020909090909090978
     },
     "fullSeasonPlan": {
-      "13": {
-        "team": "New England Patriots",
-        "prob": 100,
-        "source": "final-result",
-        "opponent": "Buffalo Bills"
-      },
       "14": {
         "team": "Chicago Bears",
         "prob": 92,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
-        "crowdPct": null
+        "crowdPct": 42.31,
+        "ev": 0.020909090909090978
       },
       "15": {
         "team": "Green Bay Packers",
@@ -65,26 +61,23 @@
     }
   },
   "crowdAdjustedRecommendation": {
-    "week": 13,
+    "week": 14,
     "pick": {
-      "team": "New England Patriots",
-      "prob": 100,
-      "source": "final-result",
-      "opponent": "Buffalo Bills"
+      "team": "Chicago Bears",
+      "prob": 92,
+      "source": "kalshi",
+      "opponent": "Miami Dolphins",
+      "crowdPct": 42.31,
+      "ev": 0.020909090909090978
     },
     "fullSeasonPlan": {
-      "13": {
-        "team": "New England Patriots",
-        "prob": 100,
-        "source": "final-result",
-        "opponent": "Buffalo Bills"
-      },
       "14": {
         "team": "Chicago Bears",
         "prob": 92,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
-        "crowdPct": null
+        "crowdPct": 42.31,
+        "ev": 0.020909090909090978
       },
       "15": {
         "team": "Green Bay Packers",
