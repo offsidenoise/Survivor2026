@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:01:30.438Z",
+  "updated": "2026-12-10T13:11:17.436Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     14,
@@ -18,8 +18,8 @@
       "prob": 92,
       "source": "kalshi",
       "opponent": "Miami Dolphins",
-      "crowdPct": 42.31,
-      "ev": 0.020909090909090978
+      "crowdPct": 41.18,
+      "ev": 0.02044444444444447
     },
     "fullSeasonPlan": {
       "14": {
@@ -27,8 +27,8 @@
         "prob": 92,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
-        "crowdPct": 42.31,
-        "ev": 0.020909090909090978
+        "crowdPct": 41.18,
+        "ev": 0.02044444444444447
       },
       "15": {
         "team": "Green Bay Packers",
@@ -38,10 +38,10 @@
         "crowdPct": null
       },
       "16": {
-        "team": "Detroit Lions",
-        "prob": 75.452,
+        "team": "Tampa Bay Buccaneers",
+        "prob": 77.104,
         "source": "powerindex",
-        "opponent": "New York Giants",
+        "opponent": "Atlanta Falcons",
         "crowdPct": null
       },
       "17": {
@@ -67,8 +67,8 @@
       "prob": 92,
       "source": "kalshi",
       "opponent": "Miami Dolphins",
-      "crowdPct": 42.31,
-      "ev": 0.020909090909090978
+      "crowdPct": 41.18,
+      "ev": 0.02044444444444447
     },
     "fullSeasonPlan": {
       "14": {
@@ -76,8 +76,8 @@
         "prob": 92,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
-        "crowdPct": 42.31,
-        "ev": 0.020909090909090978
+        "crowdPct": 41.18,
+        "ev": 0.02044444444444447
       },
       "15": {
         "team": "Green Bay Packers",
@@ -87,10 +87,10 @@
         "crowdPct": null
       },
       "16": {
-        "team": "Detroit Lions",
-        "prob": 75.452,
+        "team": "Tampa Bay Buccaneers",
+        "prob": 77.104,
         "source": "powerindex",
-        "opponent": "New York Giants",
+        "opponent": "Atlanta Falcons",
         "crowdPct": null
       },
       "17": {

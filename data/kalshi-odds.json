@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T10:35:03.646Z",
+  "updated": "2026-12-10T13:10:09.059Z",
   "odds": {
     "Chiefs_Patriots": {
       "teams": {
@@ -101,15 +101,15 @@
     },
     "Eagles_Seahawks": {
       "teams": {
-        "Seahawks": 77,
-        "Eagles": 23
+        "Seahawks": 78,
+        "Eagles": 22
       },
       "eventTicker": "KXNFLGAME-26DEC19SEAPHI"
     },
     "49ers_Chargers": {
       "teams": {
-        "49ers": 88,
-        "Chargers": 12
+        "49ers": 89,
+        "Chargers": 11
       },
       "eventTicker": "KXNFLGAME-26DEC17SFLAC"
     },
