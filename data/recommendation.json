@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T13:11:17.436Z",
+  "updated": "2026-12-11T08:56:16.616Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     14,
@@ -14,46 +14,42 @@
   "originalRecommendation": {
     "week": 14,
     "pick": {
-      "team": "Chicago Bears",
-      "prob": 92,
-      "source": "kalshi",
-      "opponent": "Miami Dolphins",
-      "crowdPct": 41.18,
-      "ev": 0.02044444444444447
+      "team": "Minnesota Vikings",
+      "prob": 100,
+      "source": "final-result",
+      "opponent": "New England Patriots"
     },
     "fullSeasonPlan": {
       "14": {
-        "team": "Chicago Bears",
-        "prob": 92,
-        "source": "kalshi",
-        "opponent": "Miami Dolphins",
-        "crowdPct": 41.18,
-        "ev": 0.02044444444444447
+        "team": "Minnesota Vikings",
+        "prob": 100,
+        "source": "final-result",
+        "opponent": "New England Patriots"
       },
       "15": {
         "team": "Green Bay Packers",
-        "prob": 90,
+        "prob": 89,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "16": {
         "team": "Tampa Bay Buccaneers",
-        "prob": 77.104,
+        "prob": 77.52,
         "source": "powerindex",
         "opponent": "Atlanta Falcons",
         "crowdPct": null
       },
       "17": {
         "team": "San Francisco 49ers",
-        "prob": 92.352,
+        "prob": 92.535,
         "source": "powerindex",
         "opponent": "Philadelphia Eagles",
         "crowdPct": null
       },
       "18": {
         "team": "Kansas City Chiefs",
-        "prob": 92.917,
+        "prob": 92.96,
         "source": "powerindex",
         "opponent": "Las Vegas Raiders",
         "crowdPct": null
@@ -63,46 +59,42 @@
   "crowdAdjustedRecommendation": {
     "week": 14,
     "pick": {
-      "team": "Chicago Bears",
-      "prob": 92,
-      "source": "kalshi",
-      "opponent": "Miami Dolphins",
-      "crowdPct": 41.18,
-      "ev": 0.02044444444444447
+      "team": "Minnesota Vikings",
+      "prob": 100,
+      "source": "final-result",
+      "opponent": "New England Patriots"
     },
     "fullSeasonPlan": {
       "14": {
-        "team": "Chicago Bears",
-        "prob": 92,
-        "source": "kalshi",
-        "opponent": "Miami Dolphins",
-        "crowdPct": 41.18,
-        "ev": 0.02044444444444447
+        "team": "Minnesota Vikings",
+        "prob": 100,
+        "source": "final-result",
+        "opponent": "New England Patriots"
       },
       "15": {
         "team": "Green Bay Packers",
-        "prob": 90,
+        "prob": 89,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "16": {
         "team": "Tampa Bay Buccaneers",
-        "prob": 77.104,
+        "prob": 77.52,
         "source": "powerindex",
         "opponent": "Atlanta Falcons",
         "crowdPct": null
       },
       "17": {
         "team": "San Francisco 49ers",
-        "prob": 92.352,
+        "prob": 92.535,
         "source": "powerindex",
         "opponent": "Philadelphia Eagles",
         "crowdPct": null
       },
       "18": {
         "team": "Kansas City Chiefs",
-        "prob": 92.917,
+        "prob": 92.96,
         "source": "powerindex",
         "opponent": "Las Vegas Raiders",
         "crowdPct": null
