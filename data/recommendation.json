@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T05:12:13.674Z",
+  "updated": "2026-12-12T21:38:31.478Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     14,
@@ -28,7 +28,7 @@
       },
       "15": {
         "team": "Green Bay Packers",
-        "prob": 89,
+        "prob": 90,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
@@ -49,7 +49,7 @@
       },
       "18": {
         "team": "Kansas City Chiefs",
-        "prob": 92.96,
+        "prob": 93.04599999999999,
         "source": "powerindex",
         "opponent": "Las Vegas Raiders",
         "crowdPct": null
@@ -73,7 +73,7 @@
       },
       "15": {
         "team": "Green Bay Packers",
-        "prob": 89,
+        "prob": 90,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
@@ -94,7 +94,7 @@
       },
       "18": {
         "team": "Kansas City Chiefs",
-        "prob": 92.96,
+        "prob": 93.04599999999999,
         "source": "powerindex",
         "opponent": "Las Vegas Raiders",
         "crowdPct": null

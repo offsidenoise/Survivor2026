@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T05:11:02.812Z",
+  "updated": "2026-12-12T21:37:28.321Z",
   "season": 2026,
   "currentWeek": 14,
   "weeks": {
@@ -4430,7 +4430,7 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png"
           },
           "espnOdds": {
-            "details": "CHI -15.5",
+            "details": "CHI -16.5",
             "overUnder": 40.5,
             "provider": "DraftKings",
             "homeProb": null,
@@ -4711,7 +4711,7 @@
           },
           "espnOdds": {
             "details": "JAX -6.5",
-            "overUnder": 38.5,
+            "overUnder": 37.5,
             "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
@@ -4770,7 +4770,7 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
           },
           "espnOdds": {
-            "details": "SEA -7.5",
+            "details": "SEA -7",
             "overUnder": 40.5,
             "provider": "DraftKings",
             "homeProb": null,
