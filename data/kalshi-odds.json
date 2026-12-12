@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T05:11:02.983Z",
+  "updated": "2026-12-12T10:35:59.188Z",
   "odds": {
     "Chiefs_Patriots": {
       "teams": {
@@ -10,8 +10,8 @@
     },
     "Lions_Vikings": {
       "teams": {
-        "Vikings": 57,
-        "Lions": 43
+        "Vikings": 58,
+        "Lions": 42
       },
       "eventTicker": "KXNFLGAME-26DEC20DETMIN"
     },
@@ -52,8 +52,8 @@
     },
     "Ravens_Steelers": {
       "teams": {
-        "Steelers": 60,
-        "Ravens": 40
+        "Steelers": 59,
+        "Ravens": 41
       },
       "eventTicker": "KXNFLGAME-26DEC20BALPIT"
     },
@@ -94,15 +94,15 @@
     },
     "Bears_Bills": {
       "teams": {
-        "Bears": 48,
-        "Bills": 52
+        "Bears": 49,
+        "Bills": 51
       },
       "eventTicker": "KXNFLGAME-26DEC19CHIBUF"
     },
     "Eagles_Seahawks": {
       "teams": {
-        "Seahawks": 75,
-        "Eagles": 25
+        "Seahawks": 76,
+        "Eagles": 24
       },
       "eventTicker": "KXNFLGAME-26DEC19SEAPHI"
     },
