@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-13T11:51:01.739Z",
+  "updated": "2026-12-13T16:15:35.627Z",
   "odds": {
     "Chiefs_Patriots": {
       "teams": {
-        "Patriots": 20,
-        "Chiefs": 80
+        "Patriots": 21,
+        "Chiefs": 79
       },
       "eventTicker": "KXNFLGAME-26DEC21NEKC"
     },
     "Lions_Vikings": {
       "teams": {
-        "Vikings": 58,
-        "Lions": 42
+        "Vikings": 57,
+        "Lions": 43
       },
       "eventTicker": "KXNFLGAME-26DEC20DETMIN"
     },
@@ -38,15 +38,15 @@
     },
     "Commanders_Falcons": {
       "teams": {
-        "Commanders": 66,
-        "Falcons": 34
+        "Commanders": 67,
+        "Falcons": 33
       },
       "eventTicker": "KXNFLGAME-26DEC20ATLWAS"
     },
     "Buccaneers_Saints": {
       "teams": {
-        "Buccaneers": 70,
-        "Saints": 30
+        "Buccaneers": 69,
+        "Saints": 31
       },
       "eventTicker": "KXNFLGAME-26DEC20NOTB"
     },
@@ -87,8 +87,8 @@
     },
     "Dolphins_Packers": {
       "teams": {
-        "Dolphins": 10,
-        "Packers": 90
+        "Dolphins": 11,
+        "Packers": 89
       },
       "eventTicker": "KXNFLGAME-26DEC20MIAGB"
     },
@@ -108,8 +108,8 @@
     },
     "49ers_Chargers": {
       "teams": {
-        "49ers": 88,
-        "Chargers": 12
+        "49ers": 87,
+        "Chargers": 13
       },
       "eventTicker": "KXNFLGAME-26DEC17SFLAC"
     },
@@ -122,15 +122,15 @@
     },
     "Bills_Packers": {
       "teams": {
-        "Packers": 44,
-        "Bills": 56
+        "Packers": 43,
+        "Bills": 57
       },
       "eventTicker": "KXNFLGAME-26DEC13BUFGB"
     },
     "Bengals_Chiefs": {
       "teams": {
-        "Chiefs": 56,
-        "Bengals": 44
+        "Chiefs": 55,
+        "Bengals": 45
       },
       "eventTicker": "KXNFLGAME-26DEC13KCCIN"
     },
