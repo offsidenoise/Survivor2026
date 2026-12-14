@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T11:52:21.258Z",
+  "updated": "2026-12-14T03:20:32.302Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     14,
@@ -14,21 +14,21 @@
   "originalRecommendation": {
     "week": 14,
     "pick": {
-      "team": "Minnesota Vikings",
+      "team": "Seattle Seahawks",
       "prob": 100,
       "source": "final-result",
-      "opponent": "New England Patriots"
+      "opponent": "New York Giants"
     },
     "fullSeasonPlan": {
       "14": {
-        "team": "Minnesota Vikings",
+        "team": "Seattle Seahawks",
         "prob": 100,
         "source": "final-result",
-        "opponent": "New England Patriots"
+        "opponent": "New York Giants"
       },
       "15": {
         "team": "Green Bay Packers",
-        "prob": 90,
+        "prob": 88,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
@@ -59,21 +59,21 @@
   "crowdAdjustedRecommendation": {
     "week": 14,
     "pick": {
-      "team": "Minnesota Vikings",
+      "team": "Seattle Seahawks",
       "prob": 100,
       "source": "final-result",
-      "opponent": "New England Patriots"
+      "opponent": "New York Giants"
     },
     "fullSeasonPlan": {
       "14": {
-        "team": "Minnesota Vikings",
+        "team": "Seattle Seahawks",
         "prob": 100,
         "source": "final-result",
-        "opponent": "New England Patriots"
+        "opponent": "New York Giants"
       },
       "15": {
         "team": "Green Bay Packers",
-        "prob": 90,
+        "prob": 88,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
