@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T03:19:35.189Z",
+  "updated": "2026-12-14T06:32:35.281Z",
   "odds": {
     "Chiefs_Patriots": {
       "teams": {
@@ -10,8 +10,8 @@
     },
     "Lions_Vikings": {
       "teams": {
-        "Vikings": 62,
-        "Lions": 38
+        "Vikings": 64,
+        "Lions": 36
       },
       "eventTicker": "KXNFLGAME-26DEC20DETMIN"
     },
@@ -73,15 +73,15 @@
     },
     "Colts_Titans": {
       "teams": {
-        "Titans": 51,
-        "Colts": 49
+        "Titans": 50,
+        "Colts": 50
       },
       "eventTicker": "KXNFLGAME-26DEC20INDTEN"
     },
     "Jaguars_Texans": {
       "teams": {
-        "Jaguars": 55,
-        "Texans": 45
+        "Jaguars": 59,
+        "Texans": 41
       },
       "eventTicker": "KXNFLGAME-26DEC20JACHOU"
     },
@@ -94,8 +94,8 @@
     },
     "Bears_Bills": {
       "teams": {
-        "Bears": 47,
-        "Bills": 53
+        "Bears": 45,
+        "Bills": 55
       },
       "eventTicker": "KXNFLGAME-26DEC19CHIBUF"
     },
@@ -115,17 +115,10 @@
     },
     "Jaguars_Steelers": {
       "teams": {
-        "Steelers": 28,
-        "Jaguars": 72
+        "Steelers": 29,
+        "Jaguars": 71
       },
       "eventTicker": "KXNFLGAME-26DEC14PITJAC"
-    },
-    "Bills_Packers": {
-      "teams": {
-        "Packers": 77,
-        "Bills": 23
-      },
-      "eventTicker": "KXNFLGAME-26DEC13BUFGB"
     }
   },
   "unmapped": []
