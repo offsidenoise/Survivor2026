@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T03:20:32.302Z",
+  "updated": "2026-12-15T00:40:01.062Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     14,
@@ -28,28 +28,28 @@
       },
       "15": {
         "team": "Green Bay Packers",
-        "prob": 88,
+        "prob": 87,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "16": {
-        "team": "Tampa Bay Buccaneers",
-        "prob": 77.52,
+        "team": "Houston Texans",
+        "prob": 82.123,
         "source": "powerindex",
-        "opponent": "Atlanta Falcons",
+        "opponent": "Philadelphia Eagles",
         "crowdPct": null
       },
       "17": {
         "team": "San Francisco 49ers",
-        "prob": 92.535,
+        "prob": 96.423,
         "source": "powerindex",
         "opponent": "Philadelphia Eagles",
         "crowdPct": null
       },
       "18": {
         "team": "Kansas City Chiefs",
-        "prob": 93.04599999999999,
+        "prob": 93.619,
         "source": "powerindex",
         "opponent": "Las Vegas Raiders",
         "crowdPct": null
@@ -73,28 +73,28 @@
       },
       "15": {
         "team": "Green Bay Packers",
-        "prob": 88,
+        "prob": 87,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "16": {
-        "team": "Tampa Bay Buccaneers",
-        "prob": 77.52,
+        "team": "Houston Texans",
+        "prob": 82.123,
         "source": "powerindex",
-        "opponent": "Atlanta Falcons",
+        "opponent": "Philadelphia Eagles",
         "crowdPct": null
       },
       "17": {
         "team": "San Francisco 49ers",
-        "prob": 92.535,
+        "prob": 96.423,
         "source": "powerindex",
         "opponent": "Philadelphia Eagles",
         "crowdPct": null
       },
       "18": {
         "team": "Kansas City Chiefs",
-        "prob": 93.04599999999999,
+        "prob": 93.619,
         "source": "powerindex",
         "opponent": "Las Vegas Raiders",
         "crowdPct": null
