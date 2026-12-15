@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-15T00:39:04.243Z",
+  "updated": "2026-12-15T02:36:16.773Z",
   "odds": {
     "Chiefs_Patriots": {
       "teams": {
-        "Patriots": 18,
-        "Chiefs": 82
+        "Patriots": 17,
+        "Chiefs": 83
       },
       "eventTicker": "KXNFLGAME-26DEC21NEKC"
     },
     "Lions_Vikings": {
       "teams": {
-        "Vikings": 63,
-        "Lions": 37
+        "Vikings": 64,
+        "Lions": 36
       },
       "eventTicker": "KXNFLGAME-26DEC20DETMIN"
     },
@@ -24,8 +24,8 @@
     },
     "Cowboys_Rams": {
       "teams": {
-        "Rams": 64,
-        "Cowboys": 36
+        "Rams": 65,
+        "Cowboys": 35
       },
       "eventTicker": "KXNFLGAME-26DEC20DALLAR"
     },
@@ -115,8 +115,8 @@
     },
     "Jaguars_Steelers": {
       "teams": {
-        "Steelers": 31,
-        "Jaguars": 69
+        "Steelers": 11,
+        "Jaguars": 89
       },
       "eventTicker": "KXNFLGAME-26DEC14PITJAC"
     }
