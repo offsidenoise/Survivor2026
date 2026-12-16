@@ -1,8 +1,7 @@
 {
-  "updated": "2026-12-16T01:57:35.678Z",
+  "updated": "2026-12-16T16:45:25.815Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
-    14,
     15,
     16,
     17,
@@ -10,32 +9,29 @@
   ],
   "powerIndexHealthy": true,
   "yahooCrowdHealthy": true,
-  "evHealthy": false,
+  "evHealthy": true,
   "originalRecommendation": {
-    "week": 14,
+    "week": 15,
     "pick": {
-      "team": "Seattle Seahawks",
-      "prob": 100,
-      "source": "final-result",
-      "opponent": "New York Giants"
+      "team": "Green Bay Packers",
+      "prob": 87,
+      "source": "kalshi",
+      "opponent": "Miami Dolphins",
+      "crowdPct": 52.13,
+      "ev": 0.019772727272727296
     },
     "fullSeasonPlan": {
-      "14": {
-        "team": "Seattle Seahawks",
-        "prob": 100,
-        "source": "final-result",
-        "opponent": "New York Giants"
-      },
       "15": {
         "team": "Green Bay Packers",
         "prob": 87,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
-        "crowdPct": null
+        "crowdPct": 52.13,
+        "ev": 0.019772727272727296
       },
       "16": {
         "team": "Cincinnati Bengals",
-        "prob": 80,
+        "prob": 82,
         "source": "kalshi",
         "opponent": "Indianapolis Colts",
         "crowdPct": null
@@ -57,30 +53,27 @@
     }
   },
   "crowdAdjustedRecommendation": {
-    "week": 14,
+    "week": 15,
     "pick": {
-      "team": "Seattle Seahawks",
-      "prob": 100,
-      "source": "final-result",
-      "opponent": "New York Giants"
+      "team": "Green Bay Packers",
+      "prob": 87,
+      "source": "kalshi",
+      "opponent": "Miami Dolphins",
+      "crowdPct": 52.13,
+      "ev": 0.019772727272727296
     },
     "fullSeasonPlan": {
-      "14": {
-        "team": "Seattle Seahawks",
-        "prob": 100,
-        "source": "final-result",
-        "opponent": "New York Giants"
-      },
       "15": {
         "team": "Green Bay Packers",
         "prob": 87,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
-        "crowdPct": null
+        "crowdPct": 52.13,
+        "ev": 0.019772727272727296
       },
       "16": {
         "team": "Cincinnati Bengals",
-        "prob": 80,
+        "prob": 82,
         "source": "kalshi",
         "opponent": "Indianapolis Colts",
         "crowdPct": null
