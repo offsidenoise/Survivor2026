@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T00:40:01.062Z",
+  "updated": "2026-12-16T01:57:35.678Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     14,
@@ -10,7 +10,7 @@
   ],
   "powerIndexHealthy": true,
   "yahooCrowdHealthy": true,
-  "evHealthy": true,
+  "evHealthy": false,
   "originalRecommendation": {
     "week": 14,
     "pick": {
@@ -34,22 +34,22 @@
         "crowdPct": null
       },
       "16": {
-        "team": "Houston Texans",
-        "prob": 82.123,
-        "source": "powerindex",
-        "opponent": "Philadelphia Eagles",
+        "team": "Cincinnati Bengals",
+        "prob": 80,
+        "source": "kalshi",
+        "opponent": "Indianapolis Colts",
         "crowdPct": null
       },
       "17": {
         "team": "San Francisco 49ers",
-        "prob": 96.423,
+        "prob": 96.31,
         "source": "powerindex",
         "opponent": "Philadelphia Eagles",
         "crowdPct": null
       },
       "18": {
         "team": "Kansas City Chiefs",
-        "prob": 93.619,
+        "prob": 93.644,
         "source": "powerindex",
         "opponent": "Las Vegas Raiders",
         "crowdPct": null
@@ -79,22 +79,22 @@
         "crowdPct": null
       },
       "16": {
-        "team": "Houston Texans",
-        "prob": 82.123,
-        "source": "powerindex",
-        "opponent": "Philadelphia Eagles",
+        "team": "Cincinnati Bengals",
+        "prob": 80,
+        "source": "kalshi",
+        "opponent": "Indianapolis Colts",
         "crowdPct": null
       },
       "17": {
         "team": "San Francisco 49ers",
-        "prob": 96.423,
+        "prob": 96.31,
         "source": "powerindex",
         "opponent": "Philadelphia Eagles",
         "crowdPct": null
       },
       "18": {
         "team": "Kansas City Chiefs",
-        "prob": 93.619,
+        "prob": 93.644,
         "source": "powerindex",
         "opponent": "Las Vegas Raiders",
         "crowdPct": null
