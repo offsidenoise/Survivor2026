@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:44:12.461Z",
+  "updated": "2026-12-16T19:43:00.234Z",
   "odds": {
     "Panthers_Steelers": {
       "teams": {
@@ -24,8 +24,8 @@
     },
     "Bengals_Colts": {
       "teams": {
-        "Colts": 18,
-        "Bengals": 82
+        "Colts": 19,
+        "Bengals": 81
       },
       "eventTicker": "KXNFLGAME-26DEC26CININD"
     },
@@ -45,8 +45,8 @@
     },
     "49ers_Chiefs": {
       "teams": {
-        "49ers": 58,
-        "Chiefs": 42
+        "49ers": 60,
+        "Chiefs": 40
       },
       "eventTicker": "KXNFLGAME-26DEC27SFKC"
     },
@@ -80,8 +80,8 @@
     },
     "Cardinals_Saints": {
       "teams": {
-        "Saints": 61,
-        "Cardinals": 39
+        "Saints": 60,
+        "Cardinals": 40
       },
       "eventTicker": "KXNFLGAME-26DEC27ARINO"
     },
@@ -101,8 +101,8 @@
     },
     "Bears_Packers": {
       "teams": {
-        "Packers": 32,
-        "Bears": 68
+        "Packers": 31,
+        "Bears": 69
       },
       "eventTicker": "KXNFLGAME-26DEC25GBCHI"
     },
@@ -178,8 +178,8 @@
     },
     "Bengals_Panthers": {
       "teams": {
-        "Bengals": 63,
-        "Panthers": 37
+        "Bengals": 64,
+        "Panthers": 36
       },
       "eventTicker": "KXNFLGAME-26DEC20CINCAR"
     },
@@ -192,8 +192,8 @@
     },
     "Jaguars_Texans": {
       "teams": {
-        "Jaguars": 40,
-        "Texans": 60
+        "Jaguars": 43,
+        "Texans": 57
       },
       "eventTicker": "KXNFLGAME-26DEC20JACHOU"
     },
