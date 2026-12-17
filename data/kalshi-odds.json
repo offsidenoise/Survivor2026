@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T04:45:57.814Z",
+  "updated": "2026-12-17T07:15:58.299Z",
   "odds": {
     "Panthers_Steelers": {
       "teams": {
@@ -17,8 +17,8 @@
     },
     "Commanders_Vikings": {
       "teams": {
-        "Commanders": 30,
-        "Vikings": 70
+        "Commanders": 29,
+        "Vikings": 71
       },
       "eventTicker": "KXNFLGAME-26DEC26WASMIN"
     },
@@ -31,15 +31,15 @@
     },
     "Giants_Lions": {
       "teams": {
-        "Giants": 28,
-        "Lions": 72
+        "Giants": 27,
+        "Lions": 73
       },
       "eventTicker": "KXNFLGAME-26DEC28NYGDET"
     },
     "Cowboys_Jaguars": {
       "teams": {
-        "Jaguars": 63,
-        "Cowboys": 37
+        "Jaguars": 62,
+        "Cowboys": 38
       },
       "eventTicker": "KXNFLGAME-26DEC27JACDAL"
     },
@@ -108,8 +108,8 @@
     },
     "Eagles_Texans": {
       "teams": {
-        "Eagles": 29,
-        "Texans": 71
+        "Eagles": 30,
+        "Texans": 70
       },
       "eventTicker": "KXNFLGAME-26DEC24HOUPHI"
     },
@@ -122,8 +122,8 @@
     },
     "Lions_Vikings": {
       "teams": {
-        "Vikings": 66,
-        "Lions": 34
+        "Vikings": 65,
+        "Lions": 35
       },
       "eventTicker": "KXNFLGAME-26DEC20DETMIN"
     },
@@ -143,15 +143,15 @@
     },
     "Cardinals_Jets": {
       "teams": {
-        "Jets": 68,
-        "Cardinals": 32
+        "Jets": 67,
+        "Cardinals": 33
       },
       "eventTicker": "KXNFLGAME-26DEC20NYJARI"
     },
     "Commanders_Falcons": {
       "teams": {
-        "Commanders": 70,
-        "Falcons": 30
+        "Commanders": 69,
+        "Falcons": 31
       },
       "eventTicker": "KXNFLGAME-26DEC20ATLWAS"
     },
@@ -171,8 +171,8 @@
     },
     "Browns_Giants": {
       "teams": {
-        "Giants": 59,
-        "Browns": 41
+        "Giants": 58,
+        "Browns": 42
       },
       "eventTicker": "KXNFLGAME-26DEC20CLENYG"
     },
@@ -206,8 +206,8 @@
     },
     "Bears_Bills": {
       "teams": {
-        "Bears": 42,
-        "Bills": 58
+        "Bears": 41,
+        "Bills": 59
       },
       "eventTicker": "KXNFLGAME-26DEC19CHIBUF"
     },
