@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T04:47:08.130Z",
+  "updated": "2026-12-17T12:27:33.424Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     15,
@@ -17,8 +17,8 @@
       "prob": 88,
       "source": "kalshi",
       "opponent": "Miami Dolphins",
-      "crowdPct": 52.13,
-      "ev": 0.019999999999999962
+      "crowdPct": 51.85,
+      "ev": 0.01999999999999987
     },
     "fullSeasonPlan": {
       "15": {
@@ -26,8 +26,8 @@
         "prob": 88,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
-        "crowdPct": 52.13,
-        "ev": 0.019999999999999962
+        "crowdPct": 51.85,
+        "ev": 0.01999999999999987
       },
       "16": {
         "team": "Cincinnati Bengals",
@@ -59,8 +59,8 @@
       "prob": 88,
       "source": "kalshi",
       "opponent": "Miami Dolphins",
-      "crowdPct": 52.13,
-      "ev": 0.019999999999999962
+      "crowdPct": 51.85,
+      "ev": 0.01999999999999987
     },
     "fullSeasonPlan": {
       "15": {
@@ -68,8 +68,8 @@
         "prob": 88,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
-        "crowdPct": 52.13,
-        "ev": 0.019999999999999962
+        "crowdPct": 51.85,
+        "ev": 0.01999999999999987
       },
       "16": {
         "team": "Cincinnati Bengals",

@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-17T04:47:08.030Z",
+  "updated": "2026-12-17T12:27:33.351Z",
   "verifiedThisRun": true,
   "gamesAttempted": 272,
-  "gamesSucceeded": 270,
+  "gamesSucceeded": 272,
   "predictions": {
     "401872656": {
       "awayProb": 38.578,
@@ -861,8 +861,8 @@
       "homeProb": 37.616
     },
     "401873130": {
-      "awayProb": 38.446000000000005,
-      "homeProb": 61.246
+      "awayProb": 37.524,
+      "homeProb": 62.17399999999999
     },
     "401873131": {
       "awayProb": 56.686,
@@ -961,8 +961,8 @@
       "homeProb": 37.939
     },
     "401873155": {
-      "awayProb": 23.467,
-      "homeProb": 76.344
+      "awayProb": 23.961,
+      "homeProb": 75.847
     },
     "401873156": {
       "awayProb": 21.83,
@@ -1001,8 +1001,8 @@
       "homeProb": 43.415
     },
     "401873165": {
-      "awayProb": 29.948000000000004,
-      "homeProb": 69.812
+      "awayProb": 30.658,
+      "homeProb": 69.095
     },
     "401873166": {
       "awayProb": 67.19000000000001,
@@ -1069,8 +1069,16 @@
       "homeProb": 86.095
     },
     "401873182": {
-      "awayProb": 25.196,
-      "homeProb": 74.602
+      "awayProb": 24.504,
+      "homeProb": 75.3
+    },
+    "401873183": {
+      "awayProb": 57.638999999999996,
+      "homeProb": 42.024
+    },
+    "401873184": {
+      "awayProb": 95.584,
+      "homeProb": 4.381
     },
     "401873185": {
       "awayProb": 44.971,
