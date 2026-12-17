@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:26:31.457Z",
+  "updated": "2026-12-17T14:28:26.875Z",
   "odds": {
     "Panthers_Steelers": {
       "teams": {
@@ -38,8 +38,8 @@
     },
     "Cowboys_Jaguars": {
       "teams": {
-        "Jaguars": 63,
-        "Cowboys": 37
+        "Jaguars": 62,
+        "Cowboys": 38
       },
       "eventTicker": "KXNFLGAME-26DEC27JACDAL"
     },
@@ -66,8 +66,8 @@
     },
     "Chargers_Dolphins": {
       "teams": {
-        "Dolphins": 39,
-        "Chargers": 61
+        "Dolphins": 38,
+        "Chargers": 62
       },
       "eventTicker": "KXNFLGAME-26DEC27LACMIA"
     },
@@ -87,8 +87,8 @@
     },
     "Rams_Seahawks": {
       "teams": {
-        "Seahawks": 67,
-        "Rams": 33
+        "Seahawks": 66,
+        "Rams": 34
       },
       "eventTicker": "KXNFLGAME-26DEC25LARSEA"
     },
@@ -101,15 +101,15 @@
     },
     "Bears_Packers": {
       "teams": {
-        "Packers": 32,
-        "Bears": 68
+        "Packers": 31,
+        "Bears": 69
       },
       "eventTicker": "KXNFLGAME-26DEC25GBCHI"
     },
     "Eagles_Texans": {
       "teams": {
-        "Eagles": 28,
-        "Texans": 72
+        "Eagles": 27,
+        "Texans": 73
       },
       "eventTicker": "KXNFLGAME-26DEC24HOUPHI"
     },
@@ -143,8 +143,8 @@
     },
     "Cardinals_Jets": {
       "teams": {
-        "Jets": 67,
-        "Cardinals": 33
+        "Jets": 68,
+        "Cardinals": 32
       },
       "eventTicker": "KXNFLGAME-26DEC20NYJARI"
     },
@@ -171,8 +171,8 @@
     },
     "Browns_Giants": {
       "teams": {
-        "Giants": 59,
-        "Browns": 41
+        "Giants": 58,
+        "Browns": 42
       },
       "eventTicker": "KXNFLGAME-26DEC20CLENYG"
     },
