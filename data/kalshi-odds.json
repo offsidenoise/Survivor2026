@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-16T23:46:21.101Z",
+  "updated": "2026-12-17T01:07:33.648Z",
   "odds": {
     "Panthers_Steelers": {
       "teams": {
-        "Steelers": 55,
-        "Panthers": 45
+        "Steelers": 54,
+        "Panthers": 46
       },
       "eventTicker": "KXNFLGAME-26DEC27CARPIT"
     },
@@ -17,15 +17,15 @@
     },
     "Commanders_Vikings": {
       "teams": {
-        "Commanders": 30,
-        "Vikings": 70
+        "Commanders": 29,
+        "Vikings": 71
       },
       "eventTicker": "KXNFLGAME-26DEC26WASMIN"
     },
     "Bengals_Colts": {
       "teams": {
-        "Colts": 20,
-        "Bengals": 80
+        "Colts": 19,
+        "Bengals": 81
       },
       "eventTicker": "KXNFLGAME-26DEC26CININD"
     },
@@ -52,15 +52,15 @@
     },
     "Raiders_Titans": {
       "teams": {
-        "Titans": 44,
-        "Raiders": 56
+        "Titans": 43,
+        "Raiders": 57
       },
       "eventTicker": "KXNFLGAME-26DEC27TENLV"
     },
     "Jets_Patriots": {
       "teams": {
-        "Jets": 55,
-        "Patriots": 45
+        "Jets": 56,
+        "Patriots": 44
       },
       "eventTicker": "KXNFLGAME-26DEC27NENYJ"
     },
@@ -80,8 +80,8 @@
     },
     "Cardinals_Saints": {
       "teams": {
-        "Saints": 60,
-        "Cardinals": 40
+        "Saints": 61,
+        "Cardinals": 39
       },
       "eventTicker": "KXNFLGAME-26DEC27ARINO"
     },
@@ -94,22 +94,22 @@
     },
     "Bills_Broncos": {
       "teams": {
-        "Broncos": 43,
-        "Bills": 57
+        "Broncos": 46,
+        "Bills": 54
       },
       "eventTicker": "KXNFLGAME-26DEC25BUFDEN"
     },
     "Bears_Packers": {
       "teams": {
-        "Packers": 31,
-        "Bears": 69
+        "Packers": 32,
+        "Bears": 68
       },
       "eventTicker": "KXNFLGAME-26DEC25GBCHI"
     },
     "Eagles_Texans": {
       "teams": {
-        "Eagles": 29,
-        "Texans": 71
+        "Eagles": 28,
+        "Texans": 72
       },
       "eventTicker": "KXNFLGAME-26DEC24HOUPHI"
     },
@@ -199,8 +199,8 @@
     },
     "Dolphins_Packers": {
       "teams": {
-        "Dolphins": 13,
-        "Packers": 87
+        "Dolphins": 12,
+        "Packers": 88
       },
       "eventTicker": "KXNFLGAME-26DEC20MIAGB"
     },
