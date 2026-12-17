@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-17T14:28:26.875Z",
+  "updated": "2026-12-17T19:14:31.708Z",
   "odds": {
     "Panthers_Steelers": {
       "teams": {
-        "Steelers": 54,
-        "Panthers": 46
+        "Steelers": 53,
+        "Panthers": 47
       },
       "eventTicker": "KXNFLGAME-26DEC27CARPIT"
     },
     "Buccaneers_Falcons": {
       "teams": {
-        "Buccaneers": 65,
-        "Falcons": 35
+        "Buccaneers": 66,
+        "Falcons": 34
       },
       "eventTicker": "KXNFLGAME-26DEC27TBATL"
     },
     "Commanders_Vikings": {
       "teams": {
-        "Commanders": 29,
-        "Vikings": 71
+        "Commanders": 30,
+        "Vikings": 70
       },
       "eventTicker": "KXNFLGAME-26DEC26WASMIN"
     },
@@ -52,15 +52,15 @@
     },
     "Raiders_Titans": {
       "teams": {
-        "Titans": 42,
-        "Raiders": 58
+        "Titans": 43,
+        "Raiders": 57
       },
       "eventTicker": "KXNFLGAME-26DEC27TENLV"
     },
     "Jets_Patriots": {
       "teams": {
-        "Jets": 56,
-        "Patriots": 44
+        "Jets": 55,
+        "Patriots": 45
       },
       "eventTicker": "KXNFLGAME-26DEC27NENYJ"
     },
@@ -80,8 +80,8 @@
     },
     "Cardinals_Saints": {
       "teams": {
-        "Saints": 61,
-        "Cardinals": 39
+        "Saints": 60,
+        "Cardinals": 40
       },
       "eventTicker": "KXNFLGAME-26DEC27ARINO"
     },
@@ -94,15 +94,15 @@
     },
     "Bills_Broncos": {
       "teams": {
-        "Broncos": 45,
-        "Bills": 55
+        "Broncos": 43,
+        "Bills": 57
       },
       "eventTicker": "KXNFLGAME-26DEC25BUFDEN"
     },
     "Bears_Packers": {
       "teams": {
-        "Packers": 31,
-        "Bears": 69
+        "Packers": 32,
+        "Bears": 68
       },
       "eventTicker": "KXNFLGAME-26DEC25GBCHI"
     },
@@ -192,8 +192,8 @@
     },
     "Jaguars_Texans": {
       "teams": {
-        "Jaguars": 43,
-        "Texans": 57
+        "Jaguars": 42,
+        "Texans": 58
       },
       "eventTicker": "KXNFLGAME-26DEC20JACHOU"
     },
@@ -220,8 +220,8 @@
     },
     "49ers_Chargers": {
       "teams": {
-        "49ers": 84,
-        "Chargers": 16
+        "49ers": 81,
+        "Chargers": 19
       },
       "eventTicker": "KXNFLGAME-26DEC17SFLAC"
     }
