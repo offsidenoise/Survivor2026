@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:47:39.684Z",
+  "updated": "2026-12-17T04:47:08.130Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     15,
@@ -14,24 +14,24 @@
     "week": 15,
     "pick": {
       "team": "Green Bay Packers",
-      "prob": 87,
+      "prob": 88,
       "source": "kalshi",
       "opponent": "Miami Dolphins",
       "crowdPct": 52.13,
-      "ev": 0.019772727272727247
+      "ev": 0.019999999999999962
     },
     "fullSeasonPlan": {
       "15": {
         "team": "Green Bay Packers",
-        "prob": 87,
+        "prob": 88,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": 52.13,
-        "ev": 0.019772727272727247
+        "ev": 0.019999999999999962
       },
       "16": {
         "team": "Cincinnati Bengals",
-        "prob": 80,
+        "prob": 81,
         "source": "kalshi",
         "opponent": "Indianapolis Colts",
         "crowdPct": null
@@ -56,24 +56,24 @@
     "week": 15,
     "pick": {
       "team": "Green Bay Packers",
-      "prob": 87,
+      "prob": 88,
       "source": "kalshi",
       "opponent": "Miami Dolphins",
       "crowdPct": 52.13,
-      "ev": 0.019772727272727247
+      "ev": 0.019999999999999962
     },
     "fullSeasonPlan": {
       "15": {
         "team": "Green Bay Packers",
-        "prob": 87,
+        "prob": 88,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": 52.13,
-        "ev": 0.019772727272727247
+        "ev": 0.019999999999999962
       },
       "16": {
         "team": "Cincinnati Bengals",
-        "prob": 80,
+        "prob": 81,
         "source": "kalshi",
         "opponent": "Indianapolis Colts",
         "crowdPct": null

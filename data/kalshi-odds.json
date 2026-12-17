@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:07:33.648Z",
+  "updated": "2026-12-17T04:45:57.814Z",
   "odds": {
     "Panthers_Steelers": {
       "teams": {
@@ -17,8 +17,8 @@
     },
     "Commanders_Vikings": {
       "teams": {
-        "Commanders": 29,
-        "Vikings": 71
+        "Commanders": 30,
+        "Vikings": 70
       },
       "eventTicker": "KXNFLGAME-26DEC26WASMIN"
     },
@@ -31,15 +31,15 @@
     },
     "Giants_Lions": {
       "teams": {
-        "Giants": 27,
-        "Lions": 73
+        "Giants": 28,
+        "Lions": 72
       },
       "eventTicker": "KXNFLGAME-26DEC28NYGDET"
     },
     "Cowboys_Jaguars": {
       "teams": {
-        "Jaguars": 62,
-        "Cowboys": 38
+        "Jaguars": 63,
+        "Cowboys": 37
       },
       "eventTicker": "KXNFLGAME-26DEC27JACDAL"
     },
@@ -52,8 +52,8 @@
     },
     "Raiders_Titans": {
       "teams": {
-        "Titans": 43,
-        "Raiders": 57
+        "Titans": 42,
+        "Raiders": 58
       },
       "eventTicker": "KXNFLGAME-26DEC27TENLV"
     },
@@ -94,22 +94,22 @@
     },
     "Bills_Broncos": {
       "teams": {
-        "Broncos": 46,
-        "Bills": 54
+        "Broncos": 45,
+        "Bills": 55
       },
       "eventTicker": "KXNFLGAME-26DEC25BUFDEN"
     },
     "Bears_Packers": {
       "teams": {
-        "Packers": 32,
-        "Bears": 68
+        "Packers": 31,
+        "Bears": 69
       },
       "eventTicker": "KXNFLGAME-26DEC25GBCHI"
     },
     "Eagles_Texans": {
       "teams": {
-        "Eagles": 28,
-        "Texans": 72
+        "Eagles": 29,
+        "Texans": 71
       },
       "eventTicker": "KXNFLGAME-26DEC24HOUPHI"
     },
@@ -122,8 +122,8 @@
     },
     "Lions_Vikings": {
       "teams": {
-        "Vikings": 65,
-        "Lions": 35
+        "Vikings": 66,
+        "Lions": 34
       },
       "eventTicker": "KXNFLGAME-26DEC20DETMIN"
     },
@@ -143,15 +143,15 @@
     },
     "Cardinals_Jets": {
       "teams": {
-        "Jets": 67,
-        "Cardinals": 33
+        "Jets": 68,
+        "Cardinals": 32
       },
       "eventTicker": "KXNFLGAME-26DEC20NYJARI"
     },
     "Commanders_Falcons": {
       "teams": {
-        "Commanders": 69,
-        "Falcons": 31
+        "Commanders": 70,
+        "Falcons": 30
       },
       "eventTicker": "KXNFLGAME-26DEC20ATLWAS"
     },
@@ -164,8 +164,8 @@
     },
     "Ravens_Steelers": {
       "teams": {
-        "Steelers": 57,
-        "Ravens": 43
+        "Steelers": 56,
+        "Ravens": 44
       },
       "eventTicker": "KXNFLGAME-26DEC20BALPIT"
     },
