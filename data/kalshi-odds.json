@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-18T21:37:53.416Z",
+  "updated": "2026-12-18T22:56:00.997Z",
   "odds": {
     "Panthers_Steelers": {
       "teams": {
-        "Steelers": 54,
-        "Panthers": 46
+        "Steelers": 55,
+        "Panthers": 45
       },
       "eventTicker": "KXNFLGAME-26DEC27CARPIT"
     },
@@ -17,8 +17,8 @@
     },
     "Commanders_Vikings": {
       "teams": {
-        "Commanders": 28,
-        "Vikings": 72
+        "Commanders": 27,
+        "Vikings": 73
       },
       "eventTicker": "KXNFLGAME-26DEC26WASMIN"
     },
@@ -31,15 +31,15 @@
     },
     "Giants_Lions": {
       "teams": {
-        "Giants": 29,
-        "Lions": 71
+        "Giants": 28,
+        "Lions": 72
       },
       "eventTicker": "KXNFLGAME-26DEC28NYGDET"
     },
     "Cowboys_Jaguars": {
       "teams": {
-        "Jaguars": 64,
-        "Cowboys": 36
+        "Jaguars": 63,
+        "Cowboys": 37
       },
       "eventTicker": "KXNFLGAME-26DEC27JACDAL"
     },
@@ -73,8 +73,8 @@
     },
     "Browns_Ravens": {
       "teams": {
-        "Browns": 50,
-        "Ravens": 50
+        "Browns": 49,
+        "Ravens": 51
       },
       "eventTicker": "KXNFLGAME-26DEC27CLEBAL"
     },
@@ -94,8 +94,8 @@
     },
     "Bills_Broncos": {
       "teams": {
-        "Broncos": 43,
-        "Bills": 57
+        "Broncos": 42,
+        "Bills": 58
       },
       "eventTicker": "KXNFLGAME-26DEC25BUFDEN"
     },
