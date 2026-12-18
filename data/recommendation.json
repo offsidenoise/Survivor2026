@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T04:04:31.095Z",
+  "updated": "2026-12-18T12:03:01.438Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     15,
@@ -14,38 +14,34 @@
     "week": 15,
     "pick": {
       "team": "San Francisco 49ers",
-      "prob": 99,
-      "source": "kalshi",
-      "opponent": "Los Angeles Chargers",
-      "crowdPct": 19.82,
-      "ev": 0.02250000000000008
+      "prob": 100,
+      "source": "final-result",
+      "opponent": "Los Angeles Chargers"
     },
     "fullSeasonPlan": {
       "15": {
         "team": "San Francisco 49ers",
-        "prob": 99,
-        "source": "kalshi",
-        "opponent": "Los Angeles Chargers",
-        "crowdPct": 19.82,
-        "ev": 0.02250000000000008
+        "prob": 100,
+        "source": "final-result",
+        "opponent": "Los Angeles Chargers"
       },
       "16": {
         "team": "Cincinnati Bengals",
-        "prob": 81,
+        "prob": 82,
         "source": "kalshi",
         "opponent": "Indianapolis Colts",
         "crowdPct": null
       },
       "17": {
         "team": "Buffalo Bills",
-        "prob": 88.481,
+        "prob": 88.496,
         "source": "powerindex",
         "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "18": {
         "team": "Kansas City Chiefs",
-        "prob": 93.644,
+        "prob": 93.56,
         "source": "powerindex",
         "opponent": "Las Vegas Raiders",
         "crowdPct": null
@@ -56,38 +52,34 @@
     "week": 15,
     "pick": {
       "team": "San Francisco 49ers",
-      "prob": 99,
-      "source": "kalshi",
-      "opponent": "Los Angeles Chargers",
-      "crowdPct": 19.82,
-      "ev": 0.02250000000000008
+      "prob": 100,
+      "source": "final-result",
+      "opponent": "Los Angeles Chargers"
     },
     "fullSeasonPlan": {
       "15": {
         "team": "San Francisco 49ers",
-        "prob": 99,
-        "source": "kalshi",
-        "opponent": "Los Angeles Chargers",
-        "crowdPct": 19.82,
-        "ev": 0.02250000000000008
+        "prob": 100,
+        "source": "final-result",
+        "opponent": "Los Angeles Chargers"
       },
       "16": {
         "team": "Cincinnati Bengals",
-        "prob": 81,
+        "prob": 82,
         "source": "kalshi",
         "opponent": "Indianapolis Colts",
         "crowdPct": null
       },
       "17": {
         "team": "Buffalo Bills",
-        "prob": 88.481,
+        "prob": 88.496,
         "source": "powerindex",
         "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "18": {
         "team": "Kansas City Chiefs",
-        "prob": 93.644,
+        "prob": 93.56,
         "source": "powerindex",
         "opponent": "Las Vegas Raiders",
         "crowdPct": null
