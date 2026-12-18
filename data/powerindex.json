@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:03:01.363Z",
+  "updated": "2026-12-18T21:38:55.793Z",
   "verifiedThisRun": true,
   "gamesAttempted": 272,
   "gamesSucceeded": 272,
@@ -869,8 +869,8 @@
       "homeProb": 42.845
     },
     "401873132": {
-      "awayProb": 45.574999999999996,
-      "homeProb": 54.059000000000005
+      "awayProb": 33.989000000000004,
+      "homeProb": 65.739
     },
     "401873133": {
       "awayProb": 12.794,
@@ -957,8 +957,8 @@
       "homeProb": 41.806
     },
     "401873154": {
-      "awayProb": 62.463,
-      "homeProb": 37.238
+      "awayProb": 50.724999999999994,
+      "homeProb": 48.882
     },
     "401873155": {
       "awayProb": 23.976,
