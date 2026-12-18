@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:49:51.918Z",
+  "updated": "2026-12-18T04:04:31.095Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     15,
@@ -13,21 +13,21 @@
   "originalRecommendation": {
     "week": 15,
     "pick": {
-      "team": "Green Bay Packers",
-      "prob": 88,
+      "team": "San Francisco 49ers",
+      "prob": 99,
       "source": "kalshi",
-      "opponent": "Miami Dolphins",
-      "crowdPct": 51.85,
-      "ev": 0.02
+      "opponent": "Los Angeles Chargers",
+      "crowdPct": 19.82,
+      "ev": 0.02250000000000008
     },
     "fullSeasonPlan": {
       "15": {
-        "team": "Green Bay Packers",
-        "prob": 88,
+        "team": "San Francisco 49ers",
+        "prob": 99,
         "source": "kalshi",
-        "opponent": "Miami Dolphins",
-        "crowdPct": 51.85,
-        "ev": 0.02
+        "opponent": "Los Angeles Chargers",
+        "crowdPct": 19.82,
+        "ev": 0.02250000000000008
       },
       "16": {
         "team": "Cincinnati Bengals",
@@ -37,10 +37,10 @@
         "crowdPct": null
       },
       "17": {
-        "team": "San Francisco 49ers",
-        "prob": 96.31,
+        "team": "Buffalo Bills",
+        "prob": 88.481,
         "source": "powerindex",
-        "opponent": "Philadelphia Eagles",
+        "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "18": {
@@ -55,21 +55,21 @@
   "crowdAdjustedRecommendation": {
     "week": 15,
     "pick": {
-      "team": "Green Bay Packers",
-      "prob": 88,
+      "team": "San Francisco 49ers",
+      "prob": 99,
       "source": "kalshi",
-      "opponent": "Miami Dolphins",
-      "crowdPct": 51.85,
-      "ev": 0.02
+      "opponent": "Los Angeles Chargers",
+      "crowdPct": 19.82,
+      "ev": 0.02250000000000008
     },
     "fullSeasonPlan": {
       "15": {
-        "team": "Green Bay Packers",
-        "prob": 88,
+        "team": "San Francisco 49ers",
+        "prob": 99,
         "source": "kalshi",
-        "opponent": "Miami Dolphins",
-        "crowdPct": 51.85,
-        "ev": 0.02
+        "opponent": "Los Angeles Chargers",
+        "crowdPct": 19.82,
+        "ev": 0.02250000000000008
       },
       "16": {
         "team": "Cincinnati Bengals",
@@ -79,10 +79,10 @@
         "crowdPct": null
       },
       "17": {
-        "team": "San Francisco 49ers",
-        "prob": 96.31,
+        "team": "Buffalo Bills",
+        "prob": 88.481,
         "source": "powerindex",
-        "opponent": "Philadelphia Eagles",
+        "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "18": {
