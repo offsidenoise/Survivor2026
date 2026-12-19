@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:37:53.276Z",
+  "updated": "2026-12-19T03:58:40.179Z",
   "season": 2026,
   "currentWeek": 15,
   "weeks": {
@@ -5161,7 +5161,7 @@
           },
           "espnOdds": {
             "details": "BUF -2.5",
-            "overUnder": 47.5,
+            "overUnder": 48.5,
             "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
