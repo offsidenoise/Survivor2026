@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:31:42.414Z",
+  "updated": "2026-12-19T13:37:07.855Z",
   "odds": {
     "Panthers_Steelers": {
       "teams": {
@@ -31,15 +31,15 @@
     },
     "Giants_Lions": {
       "teams": {
-        "Giants": 27,
-        "Lions": 73
+        "Giants": 28,
+        "Lions": 72
       },
       "eventTicker": "KXNFLGAME-26DEC28NYGDET"
     },
     "Cowboys_Jaguars": {
       "teams": {
-        "Jaguars": 63,
-        "Cowboys": 37
+        "Jaguars": 64,
+        "Cowboys": 36
       },
       "eventTicker": "KXNFLGAME-26DEC27JACDAL"
     },
@@ -108,8 +108,8 @@
     },
     "Eagles_Texans": {
       "teams": {
-        "Eagles": 28,
-        "Texans": 72
+        "Eagles": 27,
+        "Texans": 73
       },
       "eventTicker": "KXNFLGAME-26DEC24HOUPHI"
     },
@@ -122,8 +122,8 @@
     },
     "Lions_Vikings": {
       "teams": {
-        "Vikings": 66,
-        "Lions": 34
+        "Vikings": 65,
+        "Lions": 35
       },
       "eventTicker": "KXNFLGAME-26DEC20DETMIN"
     },
