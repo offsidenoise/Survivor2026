@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:35:26.672Z",
+  "updated": "2026-12-19T20:55:27.431Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     15,
@@ -27,7 +27,7 @@
       },
       "16": {
         "team": "Cincinnati Bengals",
-        "prob": 83,
+        "prob": 81,
         "source": "kalshi",
         "opponent": "Indianapolis Colts",
         "crowdPct": null
@@ -65,7 +65,7 @@
       },
       "16": {
         "team": "Cincinnati Bengals",
-        "prob": 83,
+        "prob": 81,
         "source": "kalshi",
         "opponent": "Indianapolis Colts",
         "crowdPct": null

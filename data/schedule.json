@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:33:58.145Z",
+  "updated": "2026-12-19T20:54:18.718Z",
   "season": 2026,
   "currentWeek": 15,
   "weeks": {
@@ -4736,7 +4736,7 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
           },
           "espnOdds": {
-            "details": "GB -14",
+            "details": "GB -13.5",
             "overUnder": 42.5,
             "provider": "Draft Kings",
             "homeProb": null,
@@ -4765,7 +4765,7 @@
           },
           "espnOdds": {
             "details": "IND -1.5",
-            "overUnder": 48.5,
+            "overUnder": 47.5,
             "provider": "Draft Kings",
             "homeProb": null,
             "awayProb": null
@@ -4821,7 +4821,7 @@
           },
           "espnOdds": {
             "details": "PIT -2.5",
-            "overUnder": 39.5,
+            "overUnder": 40.5,
             "provider": "Draft Kings",
             "homeProb": null,
             "awayProb": null
@@ -4932,8 +4932,8 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
           },
           "espnOdds": {
-            "details": "HOU -3.5",
-            "overUnder": 39.5,
+            "details": "HOU -4.5",
+            "overUnder": 40.5,
             "provider": "Draft Kings",
             "homeProb": null,
             "awayProb": null
@@ -4960,7 +4960,7 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png"
           },
           "espnOdds": {
-            "details": "NYJ -5.5",
+            "details": "NYJ -4.5",
             "overUnder": 43.5,
             "provider": "Draft Kings",
             "homeProb": null,
@@ -5189,7 +5189,7 @@
           },
           "espnOdds": {
             "details": "SEA -4.5",
-            "overUnder": 40.5,
+            "overUnder": 41.5,
             "provider": "Draft Kings",
             "homeProb": null,
             "awayProb": null
