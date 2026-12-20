@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:41:18.573Z",
+  "updated": "2026-12-20T14:52:35.724Z",
   "odds": {
     "Panthers_Steelers": {
       "teams": {
@@ -10,22 +10,22 @@
     },
     "Buccaneers_Falcons": {
       "teams": {
-        "Buccaneers": 66,
-        "Falcons": 34
+        "Buccaneers": 64,
+        "Falcons": 36
       },
       "eventTicker": "KXNFLGAME-26DEC27TBATL"
     },
     "Commanders_Vikings": {
       "teams": {
-        "Commanders": 26,
-        "Vikings": 74
+        "Commanders": 27,
+        "Vikings": 73
       },
       "eventTicker": "KXNFLGAME-26DEC26WASMIN"
     },
     "Bengals_Colts": {
       "teams": {
-        "Colts": 21,
-        "Bengals": 79
+        "Colts": 20,
+        "Bengals": 80
       },
       "eventTicker": "KXNFLGAME-26DEC26CININD"
     },
@@ -45,22 +45,22 @@
     },
     "49ers_Chiefs": {
       "teams": {
-        "49ers": 62,
-        "Chiefs": 38
+        "49ers": 61,
+        "Chiefs": 39
       },
       "eventTicker": "KXNFLGAME-26DEC27SFKC"
     },
     "Raiders_Titans": {
       "teams": {
-        "Titans": 42,
-        "Raiders": 58
+        "Titans": 44,
+        "Raiders": 56
       },
       "eventTicker": "KXNFLGAME-26DEC27TENLV"
     },
     "Jets_Patriots": {
       "teams": {
-        "Jets": 55,
-        "Patriots": 45
+        "Jets": 54,
+        "Patriots": 46
       },
       "eventTicker": "KXNFLGAME-26DEC27NENYJ"
     },
@@ -80,8 +80,8 @@
     },
     "Cardinals_Saints": {
       "teams": {
-        "Saints": 61,
-        "Cardinals": 39
+        "Saints": 59,
+        "Cardinals": 41
       },
       "eventTicker": "KXNFLGAME-26DEC27ARINO"
     },
@@ -94,8 +94,8 @@
     },
     "Bills_Broncos": {
       "teams": {
-        "Broncos": 42,
-        "Bills": 58
+        "Broncos": 43,
+        "Bills": 57
       },
       "eventTicker": "KXNFLGAME-26DEC25BUFDEN"
     },
@@ -185,8 +185,8 @@
     },
     "Colts_Titans": {
       "teams": {
-        "Titans": 50,
-        "Colts": 50
+        "Titans": 54,
+        "Colts": 46
       },
       "eventTicker": "KXNFLGAME-26DEC20INDTEN"
     },
