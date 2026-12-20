@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T03:47:20.934Z",
+  "updated": "2026-12-20T11:41:18.377Z",
   "season": 2026,
   "currentWeek": 15,
   "weeks": {
@@ -4638,72 +4638,6 @@
     "15": {
       "games": [
         {
-          "id": "401873126",
-          "date": "2026-12-20T01:20Z",
-          "shortName": "CHI @ BUF",
-          "completed": false,
-          "inProgress": true,
-          "awayScore": 14,
-          "homeScore": 17,
-          "awayWinner": false,
-          "homeWinner": false,
-          "away": {
-            "code": "CHI",
-            "name": "Chicago Bears",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
-          },
-          "home": {
-            "code": "BUF",
-            "name": "Buffalo Bills",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
-          },
-          "espnOdds": null
-        },
-        {
-          "id": "401873125",
-          "date": "2026-12-19T22:00Z",
-          "shortName": "SEA @ PHI",
-          "completed": true,
-          "inProgress": false,
-          "awayScore": 25,
-          "homeScore": 17,
-          "awayWinner": true,
-          "homeWinner": false,
-          "away": {
-            "code": "SEA",
-            "name": "Seattle Seahawks",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png"
-          },
-          "home": {
-            "code": "PHI",
-            "name": "Philadelphia Eagles",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
-          },
-          "espnOdds": null
-        },
-        {
-          "id": "401873124",
-          "date": "2026-12-18T01:15Z",
-          "shortName": "SF @ LAC",
-          "completed": true,
-          "inProgress": false,
-          "awayScore": 31,
-          "homeScore": 21,
-          "awayWinner": true,
-          "homeWinner": false,
-          "away": {
-            "code": "SF",
-            "name": "San Francisco 49ers",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
-          },
-          "home": {
-            "code": "LAC",
-            "name": "Los Angeles Chargers",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
-          },
-          "espnOdds": null
-        },
-        {
           "id": "401873133",
           "date": "2026-12-20T18:00Z",
           "shortName": "MIA @ GB",
@@ -4752,8 +4686,8 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
           },
           "espnOdds": {
-            "details": "TEN -1.5",
-            "overUnder": 47.5,
+            "details": "IND -1.5",
+            "overUnder": 46.5,
             "provider": "Draft Kings",
             "homeProb": null,
             "awayProb": null
@@ -4809,7 +4743,7 @@
           },
           "espnOdds": {
             "details": "PIT -2.5",
-            "overUnder": 40.5,
+            "overUnder": 39.5,
             "provider": "Draft Kings",
             "homeProb": null,
             "awayProb": null
@@ -4836,7 +4770,7 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
           },
           "espnOdds": {
-            "details": "TB -7",
+            "details": "TB -6.5",
             "overUnder": 42.5,
             "provider": "Draft Kings",
             "homeProb": null,
@@ -4865,7 +4799,7 @@
           },
           "espnOdds": {
             "details": "WSH -5.5",
-            "overUnder": 41.5,
+            "overUnder": 43.5,
             "provider": "Draft Kings",
             "homeProb": null,
             "awayProb": null
@@ -4920,7 +4854,7 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
           },
           "espnOdds": {
-            "details": "HOU -4.5",
+            "details": "HOU -3.5",
             "overUnder": 40.5,
             "provider": "Draft Kings",
             "homeProb": null,
@@ -5040,6 +4974,72 @@
           }
         },
         {
+          "id": "401873124",
+          "date": "2026-12-18T01:15Z",
+          "shortName": "SF @ LAC",
+          "completed": true,
+          "inProgress": false,
+          "awayScore": 31,
+          "homeScore": 21,
+          "awayWinner": true,
+          "homeWinner": false,
+          "away": {
+            "code": "SF",
+            "name": "San Francisco 49ers",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
+          },
+          "home": {
+            "code": "LAC",
+            "name": "Los Angeles Chargers",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
+          },
+          "espnOdds": null
+        },
+        {
+          "id": "401873125",
+          "date": "2026-12-19T22:00Z",
+          "shortName": "SEA @ PHI",
+          "completed": true,
+          "inProgress": false,
+          "awayScore": 25,
+          "homeScore": 17,
+          "awayWinner": true,
+          "homeWinner": false,
+          "away": {
+            "code": "SEA",
+            "name": "Seattle Seahawks",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png"
+          },
+          "home": {
+            "code": "PHI",
+            "name": "Philadelphia Eagles",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
+          },
+          "espnOdds": null
+        },
+        {
+          "id": "401873126",
+          "date": "2026-12-20T01:20Z",
+          "shortName": "CHI @ BUF",
+          "completed": true,
+          "inProgress": false,
+          "awayScore": 28,
+          "homeScore": 34,
+          "awayWinner": false,
+          "homeWinner": true,
+          "away": {
+            "code": "CHI",
+            "name": "Chicago Bears",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
+          },
+          "home": {
+            "code": "BUF",
+            "name": "Buffalo Bills",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
+          },
+          "espnOdds": null
+        },
+        {
           "id": "401873139",
           "date": "2026-12-22T01:15Z",
           "shortName": "NE @ KC",
@@ -5148,7 +5148,7 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png"
           },
           "espnOdds": {
-            "details": "BUF -2.5",
+            "details": "BUF -3",
             "overUnder": 48.5,
             "provider": "Draft Kings",
             "homeProb": null,

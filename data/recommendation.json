@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T03:48:47.128Z",
+  "updated": "2026-12-20T11:42:18.583Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     15,
@@ -27,21 +27,21 @@
       },
       "16": {
         "team": "Cincinnati Bengals",
-        "prob": 80,
+        "prob": 79,
         "source": "kalshi",
         "opponent": "Indianapolis Colts",
         "crowdPct": null
       },
       "17": {
         "team": "San Francisco 49ers",
-        "prob": 96.348,
+        "prob": 96.04,
         "source": "powerindex",
         "opponent": "Philadelphia Eagles",
         "crowdPct": null
       },
       "18": {
         "team": "Kansas City Chiefs",
-        "prob": 93.56,
+        "prob": 93.853,
         "source": "powerindex",
         "opponent": "Las Vegas Raiders",
         "crowdPct": null
@@ -65,21 +65,21 @@
       },
       "16": {
         "team": "Cincinnati Bengals",
-        "prob": 80,
+        "prob": 79,
         "source": "kalshi",
         "opponent": "Indianapolis Colts",
         "crowdPct": null
       },
       "17": {
         "team": "San Francisco 49ers",
-        "prob": 96.348,
+        "prob": 96.04,
         "source": "powerindex",
         "opponent": "Philadelphia Eagles",
         "crowdPct": null
       },
       "18": {
         "team": "Kansas City Chiefs",
-        "prob": 93.56,
+        "prob": 93.853,
         "source": "powerindex",
         "opponent": "Las Vegas Raiders",
         "crowdPct": null
