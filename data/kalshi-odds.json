@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-20T02:26:58.986Z",
+  "updated": "2026-12-20T03:47:21.152Z",
   "odds": {
     "Panthers_Steelers": {
       "teams": {
-        "Steelers": 54,
-        "Panthers": 46
+        "Steelers": 55,
+        "Panthers": 45
       },
       "eventTicker": "KXNFLGAME-26DEC27CARPIT"
     },
@@ -24,8 +24,8 @@
     },
     "Bengals_Colts": {
       "teams": {
-        "Colts": 19,
-        "Bengals": 81
+        "Colts": 20,
+        "Bengals": 80
       },
       "eventTicker": "KXNFLGAME-26DEC26CININD"
     },
@@ -45,15 +45,15 @@
     },
     "49ers_Chiefs": {
       "teams": {
-        "49ers": 61,
-        "Chiefs": 39
+        "49ers": 62,
+        "Chiefs": 38
       },
       "eventTicker": "KXNFLGAME-26DEC27SFKC"
     },
     "Raiders_Titans": {
       "teams": {
-        "Titans": 43,
-        "Raiders": 57
+        "Titans": 44,
+        "Raiders": 56
       },
       "eventTicker": "KXNFLGAME-26DEC27TENLV"
     },
@@ -94,22 +94,22 @@
     },
     "Bills_Broncos": {
       "teams": {
-        "Broncos": 42,
-        "Bills": 58
+        "Broncos": 43,
+        "Bills": 57
       },
       "eventTicker": "KXNFLGAME-26DEC25BUFDEN"
     },
     "Bears_Packers": {
       "teams": {
-        "Packers": 32,
-        "Bears": 68
+        "Packers": 33,
+        "Bears": 67
       },
       "eventTicker": "KXNFLGAME-26DEC25GBCHI"
     },
     "Eagles_Texans": {
       "teams": {
-        "Eagles": 25,
-        "Texans": 75
+        "Eagles": 24,
+        "Texans": 76
       },
       "eventTicker": "KXNFLGAME-26DEC24HOUPHI"
     },
@@ -143,8 +143,8 @@
     },
     "Cardinals_Jets": {
       "teams": {
-        "Jets": 66,
-        "Cardinals": 34
+        "Jets": 67,
+        "Cardinals": 33
       },
       "eventTicker": "KXNFLGAME-26DEC20NYJARI"
     },
@@ -185,8 +185,8 @@
     },
     "Colts_Titans": {
       "teams": {
-        "Titans": 49,
-        "Colts": 51
+        "Titans": 50,
+        "Colts": 50
       },
       "eventTicker": "KXNFLGAME-26DEC20INDTEN"
     },
@@ -206,8 +206,8 @@
     },
     "Bears_Bills": {
       "teams": {
-        "Bears": 44,
-        "Bills": 56
+        "Bears": 21,
+        "Bills": 79
       },
       "eventTicker": "KXNFLGAME-26DEC19CHIBUF"
     }
