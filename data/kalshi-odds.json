@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-21T01:22:09.286Z",
+  "updated": "2026-12-21T04:07:39.539Z",
   "odds": {
     "Panthers_Steelers": {
       "teams": {
-        "Steelers": 45,
-        "Panthers": 55
+        "Steelers": 47,
+        "Panthers": 53
       },
       "eventTicker": "KXNFLGAME-26DEC27CARPIT"
     },
     "Buccaneers_Falcons": {
       "teams": {
-        "Buccaneers": 57,
-        "Falcons": 43
+        "Buccaneers": 61,
+        "Falcons": 39
       },
       "eventTicker": "KXNFLGAME-26DEC27TBATL"
     },
@@ -38,8 +38,8 @@
     },
     "Cowboys_Jaguars": {
       "teams": {
-        "Jaguars": 65,
-        "Cowboys": 35
+        "Jaguars": 66,
+        "Cowboys": 34
       },
       "eventTicker": "KXNFLGAME-26DEC27JACDAL"
     },
@@ -52,29 +52,29 @@
     },
     "Raiders_Titans": {
       "teams": {
-        "Titans": 45,
-        "Raiders": 55
+        "Titans": 44,
+        "Raiders": 56
       },
       "eventTicker": "KXNFLGAME-26DEC27TENLV"
     },
     "Jets_Patriots": {
       "teams": {
-        "Jets": 60,
-        "Patriots": 40
+        "Jets": 58,
+        "Patriots": 42
       },
       "eventTicker": "KXNFLGAME-26DEC27NENYJ"
     },
     "Chargers_Dolphins": {
       "teams": {
-        "Dolphins": 35,
-        "Chargers": 65
+        "Dolphins": 33,
+        "Chargers": 67
       },
       "eventTicker": "KXNFLGAME-26DEC27LACMIA"
     },
     "Browns_Ravens": {
       "teams": {
-        "Browns": 49,
-        "Ravens": 51
+        "Browns": 42,
+        "Ravens": 58
       },
       "eventTicker": "KXNFLGAME-26DEC27CLEBAL"
     },
@@ -87,15 +87,15 @@
     },
     "Rams_Seahawks": {
       "teams": {
-        "Seahawks": 68,
-        "Rams": 32
+        "Seahawks": 67,
+        "Rams": 33
       },
       "eventTicker": "KXNFLGAME-26DEC25LARSEA"
     },
     "Bills_Broncos": {
       "teams": {
-        "Broncos": 40,
-        "Bills": 60
+        "Broncos": 39,
+        "Bills": 61
       },
       "eventTicker": "KXNFLGAME-26DEC25BUFDEN"
     },
@@ -122,8 +122,8 @@
     },
     "Lions_Vikings": {
       "teams": {
-        "Vikings": 63,
-        "Lions": 37
+        "Vikings": 25,
+        "Lions": 75
       },
       "eventTicker": "KXNFLGAME-26DEC20DETMIN"
     }
