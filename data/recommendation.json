@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T13:33:34.597Z",
+  "updated": "2026-12-22T22:47:13.302Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     15,
@@ -27,14 +27,14 @@
       },
       "16": {
         "team": "Cincinnati Bengals",
-        "prob": 75,
+        "prob": 76,
         "source": "kalshi",
         "opponent": "Indianapolis Colts",
         "crowdPct": null
       },
       "17": {
         "team": "Buffalo Bills",
-        "prob": 84,
+        "prob": 90,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
@@ -65,14 +65,14 @@
       },
       "16": {
         "team": "Cincinnati Bengals",
-        "prob": 75,
+        "prob": 76,
         "source": "kalshi",
         "opponent": "Indianapolis Colts",
         "crowdPct": null
       },
       "17": {
         "team": "Buffalo Bills",
-        "prob": 84,
+        "prob": 90,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
