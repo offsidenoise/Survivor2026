@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:46:14.336Z",
+  "updated": "2026-12-22T23:22:58.041Z",
   "odds": {
     "Packers_Texans": {
       "teams": {
@@ -24,8 +24,8 @@
     },
     "Cardinals_Raiders": {
       "teams": {
-        "Raiders": 61,
-        "Cardinals": 39
+        "Raiders": 62,
+        "Cardinals": 38
       },
       "eventTicker": "KXNFLGAME-27JAN03LVARI"
     },
@@ -52,8 +52,8 @@
     },
     "Panthers_Seahawks": {
       "teams": {
-        "Seahawks": 63,
-        "Panthers": 37
+        "Seahawks": 62,
+        "Panthers": 38
       },
       "eventTicker": "KXNFLGAME-27JAN03SEACAR"
     },
@@ -66,8 +66,8 @@
     },
     "Steelers_Titans": {
       "teams": {
-        "Titans": 46,
-        "Steelers": 54
+        "Titans": 45,
+        "Steelers": 55
       },
       "eventTicker": "KXNFLGAME-27JAN03PITTEN"
     },
@@ -129,8 +129,8 @@
     },
     "49ers_Chiefs": {
       "teams": {
-        "49ers": 61,
-        "Chiefs": 39
+        "49ers": 62,
+        "Chiefs": 38
       },
       "eventTicker": "KXNFLGAME-26DEC27SFKC"
     },
@@ -185,8 +185,8 @@
     },
     "Bears_Packers": {
       "teams": {
-        "Packers": 36,
-        "Bears": 64
+        "Packers": 37,
+        "Bears": 63
       },
       "eventTicker": "KXNFLGAME-26DEC25GBCHI"
     },
