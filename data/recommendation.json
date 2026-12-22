@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T00:06:12.651Z",
+  "updated": "2026-12-22T13:33:34.597Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     15,
@@ -9,21 +9,21 @@
   ],
   "powerIndexHealthy": true,
   "yahooCrowdHealthy": true,
-  "evHealthy": true,
+  "evHealthy": false,
   "originalRecommendation": {
     "week": 15,
     "pick": {
-      "team": "Seattle Seahawks",
+      "team": "New England Patriots",
       "prob": 100,
       "source": "final-result",
-      "opponent": "Philadelphia Eagles"
+      "opponent": "Kansas City Chiefs"
     },
     "fullSeasonPlan": {
       "15": {
-        "team": "Seattle Seahawks",
+        "team": "New England Patriots",
         "prob": 100,
         "source": "final-result",
-        "opponent": "Philadelphia Eagles"
+        "opponent": "Kansas City Chiefs"
       },
       "16": {
         "team": "Cincinnati Bengals",
@@ -33,17 +33,17 @@
         "crowdPct": null
       },
       "17": {
-        "team": "San Francisco 49ers",
-        "prob": 94.934,
-        "source": "powerindex",
-        "opponent": "Philadelphia Eagles",
+        "team": "Buffalo Bills",
+        "prob": 84,
+        "source": "kalshi",
+        "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "18": {
-        "team": "Kansas City Chiefs",
-        "prob": 92.27300000000001,
+        "team": "San Francisco 49ers",
+        "prob": 96.493,
         "source": "powerindex",
-        "opponent": "Las Vegas Raiders",
+        "opponent": "Arizona Cardinals",
         "crowdPct": null
       }
     }
@@ -51,17 +51,17 @@
   "crowdAdjustedRecommendation": {
     "week": 15,
     "pick": {
-      "team": "Seattle Seahawks",
+      "team": "New England Patriots",
       "prob": 100,
       "source": "final-result",
-      "opponent": "Philadelphia Eagles"
+      "opponent": "Kansas City Chiefs"
     },
     "fullSeasonPlan": {
       "15": {
-        "team": "Seattle Seahawks",
+        "team": "New England Patriots",
         "prob": 100,
         "source": "final-result",
-        "opponent": "Philadelphia Eagles"
+        "opponent": "Kansas City Chiefs"
       },
       "16": {
         "team": "Cincinnati Bengals",
@@ -71,17 +71,17 @@
         "crowdPct": null
       },
       "17": {
-        "team": "San Francisco 49ers",
-        "prob": 94.934,
-        "source": "powerindex",
-        "opponent": "Philadelphia Eagles",
+        "team": "Buffalo Bills",
+        "prob": 84,
+        "source": "kalshi",
+        "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "18": {
-        "team": "Kansas City Chiefs",
-        "prob": 92.27300000000001,
+        "team": "San Francisco 49ers",
+        "prob": 96.493,
         "source": "powerindex",
-        "opponent": "Las Vegas Raiders",
+        "opponent": "Arizona Cardinals",
         "crowdPct": null
       }
     }

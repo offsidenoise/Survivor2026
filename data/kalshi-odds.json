@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-22T11:42:33.504Z",
+  "updated": "2026-12-22T13:32:06.395Z",
   "odds": {
     "Packers_Texans": {
       "teams": {
-        "Texans": 39,
-        "Packers": 61
+        "Texans": 40,
+        "Packers": 60
       },
       "eventTicker": "KXNFLGAME-27JAN04HOUGB"
     },
     "49ers_Eagles": {
       "teams": {
-        "49ers": 85,
-        "Eagles": 15
+        "49ers": 84,
+        "Eagles": 16
       },
       "eventTicker": "KXNFLGAME-27JAN03PHISF"
     },
@@ -24,8 +24,8 @@
     },
     "Cardinals_Raiders": {
       "teams": {
-        "Raiders": 57,
-        "Cardinals": 43
+        "Raiders": 61,
+        "Cardinals": 39
       },
       "eventTicker": "KXNFLGAME-27JAN03LVARI"
     },
@@ -45,8 +45,8 @@
     },
     "Browns_Colts": {
       "teams": {
-        "Colts": 32,
-        "Browns": 68
+        "Colts": 35,
+        "Browns": 65
       },
       "eventTicker": "KXNFLGAME-27JAN03INDCLE"
     },
@@ -73,8 +73,8 @@
     },
     "Cowboys_Giants": {
       "teams": {
-        "Giants": 40,
-        "Cowboys": 60
+        "Giants": 41,
+        "Cowboys": 59
       },
       "eventTicker": "KXNFLGAME-27JAN03NYGDAL"
     },
@@ -94,8 +94,8 @@
     },
     "Buccaneers_Falcons": {
       "teams": {
-        "Buccaneers": 60,
-        "Falcons": 40
+        "Buccaneers": 59,
+        "Falcons": 41
       },
       "eventTicker": "KXNFLGAME-26DEC27TBATL"
     },
@@ -136,15 +136,15 @@
     },
     "Raiders_Titans": {
       "teams": {
-        "Titans": 41,
-        "Raiders": 59
+        "Titans": 42,
+        "Raiders": 58
       },
       "eventTicker": "KXNFLGAME-26DEC27TENLV"
     },
     "Jets_Patriots": {
       "teams": {
-        "Jets": 52,
-        "Patriots": 48
+        "Jets": 53,
+        "Patriots": 47
       },
       "eventTicker": "KXNFLGAME-26DEC27NENYJ"
     },
@@ -185,8 +185,8 @@
     },
     "Bears_Packers": {
       "teams": {
-        "Packers": 35,
-        "Bears": 65
+        "Packers": 36,
+        "Bears": 64
       },
       "eventTicker": "KXNFLGAME-26DEC25GBCHI"
     },
