@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T22:13:09.244Z",
+  "updated": "2026-12-23T22:36:36.958Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
@@ -24,8 +24,8 @@
     },
     "Commanders_Jaguars": {
       "teams": {
-        "Commanders": 22,
-        "Jaguars": 78
+        "Commanders": 21,
+        "Jaguars": 79
       },
       "eventTicker": "KXNFLGAME-27JAN02WASJAC"
     },
@@ -171,8 +171,8 @@
     },
     "Jets_Patriots": {
       "teams": {
-        "Jets": 55,
-        "Patriots": 45
+        "Jets": 56,
+        "Patriots": 44
       },
       "eventTicker": "KXNFLGAME-26DEC27NENYJ"
     },
