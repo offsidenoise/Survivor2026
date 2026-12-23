@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T03:28:59.930Z",
+  "updated": "2026-12-23T04:54:23.722Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
@@ -10,8 +10,8 @@
     },
     "Buccaneers_Rams": {
       "teams": {
-        "Buccaneers": 36,
-        "Rams": 64
+        "Buccaneers": 35,
+        "Rams": 65
       },
       "eventTicker": "KXNFLGAME-27JAN03LARTB"
     },
@@ -66,8 +66,8 @@
     },
     "Bills_Dolphins": {
       "teams": {
-        "Dolphins": 10,
-        "Bills": 90
+        "Dolphins": 11,
+        "Bills": 89
       },
       "eventTicker": "KXNFLGAME-27JAN03BUFMIA"
     },
