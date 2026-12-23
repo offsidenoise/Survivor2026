@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T04:54:23.722Z",
+  "updated": "2026-12-23T10:46:26.481Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
@@ -66,8 +66,8 @@
     },
     "Bills_Dolphins": {
       "teams": {
-        "Dolphins": 11,
-        "Bills": 89
+        "Dolphins": 9,
+        "Bills": 91
       },
       "eventTicker": "KXNFLGAME-27JAN03BUFMIA"
     },
@@ -101,8 +101,8 @@
     },
     "Cowboys_Giants": {
       "teams": {
-        "Giants": 46,
-        "Cowboys": 54
+        "Giants": 45,
+        "Cowboys": 55
       },
       "eventTicker": "KXNFLGAME-27JAN03NYGDAL"
     },
@@ -136,8 +136,8 @@
     },
     "Bengals_Colts": {
       "teams": {
-        "Colts": 24,
-        "Bengals": 76
+        "Colts": 25,
+        "Bengals": 75
       },
       "eventTicker": "KXNFLGAME-26DEC26CININD"
     },
@@ -157,8 +157,8 @@
     },
     "49ers_Chiefs": {
       "teams": {
-        "49ers": 61,
-        "Chiefs": 39
+        "49ers": 62,
+        "Chiefs": 38
       },
       "eventTicker": "KXNFLGAME-26DEC27SFKC"
     },
@@ -199,8 +199,8 @@
     },
     "Rams_Seahawks": {
       "teams": {
-        "Seahawks": 63,
-        "Rams": 37
+        "Seahawks": 64,
+        "Rams": 36
       },
       "eventTicker": "KXNFLGAME-26DEC25LARSEA"
     },
@@ -213,8 +213,8 @@
     },
     "Bears_Packers": {
       "teams": {
-        "Packers": 38,
-        "Bears": 62
+        "Packers": 37,
+        "Bears": 63
       },
       "eventTicker": "KXNFLGAME-26DEC25GBCHI"
     },
