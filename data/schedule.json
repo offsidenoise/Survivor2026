@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T04:54:23.526Z",
+  "updated": "2026-12-23T13:09:33.124Z",
   "season": 2026,
-  "currentWeek": 15,
+  "currentWeek": 16,
   "weeks": {
     "1": {
       "games": [
@@ -5043,7 +5043,7 @@
           },
           "espnOdds": {
             "details": "CHI -3.5",
-            "overUnder": 48.5,
+            "overUnder": 47.5,
             "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null
@@ -5295,7 +5295,7 @@
           },
           "espnOdds": {
             "details": "CAR -3",
-            "overUnder": 43.5,
+            "overUnder": 42.5,
             "provider": "DraftKings",
             "homeProb": null,
             "awayProb": null

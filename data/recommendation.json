@@ -1,40 +1,36 @@
 {
-  "updated": "2026-12-23T04:55:22.449Z",
+  "updated": "2026-12-23T13:10:54.169Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
-    15,
     16,
     17,
     18
   ],
   "powerIndexHealthy": true,
   "yahooCrowdHealthy": true,
-  "evHealthy": false,
+  "evHealthy": true,
   "originalRecommendation": {
-    "week": 15,
+    "week": 16,
     "pick": {
-      "team": "New England Patriots",
-      "prob": 100,
-      "source": "final-result",
-      "opponent": "Kansas City Chiefs"
+      "team": "Cincinnati Bengals",
+      "prob": 75,
+      "source": "kalshi",
+      "opponent": "Indianapolis Colts",
+      "crowdPct": 11.71,
+      "ev": 0.015957446808510675
     },
     "fullSeasonPlan": {
-      "15": {
-        "team": "New England Patriots",
-        "prob": 100,
-        "source": "final-result",
-        "opponent": "Kansas City Chiefs"
-      },
       "16": {
         "team": "Cincinnati Bengals",
-        "prob": 76,
+        "prob": 75,
         "source": "kalshi",
         "opponent": "Indianapolis Colts",
-        "crowdPct": null
+        "crowdPct": 11.71,
+        "ev": 0.015957446808510675
       },
       "17": {
         "team": "Buffalo Bills",
-        "prob": 89,
+        "prob": 91,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
@@ -49,30 +45,27 @@
     }
   },
   "crowdAdjustedRecommendation": {
-    "week": 15,
+    "week": 16,
     "pick": {
-      "team": "New England Patriots",
-      "prob": 100,
-      "source": "final-result",
-      "opponent": "Kansas City Chiefs"
+      "team": "Cincinnati Bengals",
+      "prob": 75,
+      "source": "kalshi",
+      "opponent": "Indianapolis Colts",
+      "crowdPct": 11.71,
+      "ev": 0.015957446808510675
     },
     "fullSeasonPlan": {
-      "15": {
-        "team": "New England Patriots",
-        "prob": 100,
-        "source": "final-result",
-        "opponent": "Kansas City Chiefs"
-      },
       "16": {
         "team": "Cincinnati Bengals",
-        "prob": 76,
+        "prob": 75,
         "source": "kalshi",
         "opponent": "Indianapolis Colts",
-        "crowdPct": null
+        "crowdPct": 11.71,
+        "ev": 0.015957446808510675
       },
       "17": {
         "team": "Buffalo Bills",
-        "prob": 89,
+        "prob": 91,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
