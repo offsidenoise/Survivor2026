@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T13:09:33.322Z",
+  "updated": "2026-12-23T17:37:58.520Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
@@ -10,22 +10,22 @@
     },
     "Buccaneers_Rams": {
       "teams": {
-        "Buccaneers": 35,
-        "Rams": 65
+        "Buccaneers": 34,
+        "Rams": 66
       },
       "eventTicker": "KXNFLGAME-27JAN03LARTB"
     },
     "Chargers_Chiefs": {
       "teams": {
-        "Chargers": 22,
-        "Chiefs": 78
+        "Chargers": 20,
+        "Chiefs": 80
       },
       "eventTicker": "KXNFLGAME-27JAN02KCLAC"
     },
     "Commanders_Jaguars": {
       "teams": {
-        "Commanders": 22,
-        "Jaguars": 78
+        "Commanders": 21,
+        "Jaguars": 79
       },
       "eventTicker": "KXNFLGAME-27JAN02WASJAC"
     },
@@ -52,15 +52,15 @@
     },
     "Cardinals_Raiders": {
       "teams": {
-        "Raiders": 62,
-        "Cardinals": 38
+        "Raiders": 61,
+        "Cardinals": 39
       },
       "eventTicker": "KXNFLGAME-27JAN03LVARI"
     },
     "Jets_Vikings": {
       "teams": {
-        "Jets": 34,
-        "Vikings": 66
+        "Jets": 35,
+        "Vikings": 65
       },
       "eventTicker": "KXNFLGAME-27JAN03MINNYJ"
     },
@@ -80,8 +80,8 @@
     },
     "Panthers_Seahawks": {
       "teams": {
-        "Seahawks": 63,
-        "Panthers": 37
+        "Seahawks": 64,
+        "Panthers": 36
       },
       "eventTicker": "KXNFLGAME-27JAN03SEACAR"
     },
@@ -157,8 +157,8 @@
     },
     "49ers_Chiefs": {
       "teams": {
-        "49ers": 62,
-        "Chiefs": 38
+        "49ers": 61,
+        "Chiefs": 39
       },
       "eventTicker": "KXNFLGAME-26DEC27SFKC"
     },
@@ -199,8 +199,8 @@
     },
     "Rams_Seahawks": {
       "teams": {
-        "Seahawks": 63,
-        "Rams": 37
+        "Seahawks": 64,
+        "Rams": 36
       },
       "eventTicker": "KXNFLGAME-26DEC25LARSEA"
     },
@@ -213,8 +213,8 @@
     },
     "Bears_Packers": {
       "teams": {
-        "Packers": 37,
-        "Bears": 63
+        "Packers": 38,
+        "Bears": 62
       },
       "eventTicker": "KXNFLGAME-26DEC25GBCHI"
     },
