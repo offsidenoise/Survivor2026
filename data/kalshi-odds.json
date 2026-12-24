@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T21:40:37.041Z",
+  "updated": "2026-12-24T22:30:34.672Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
@@ -185,8 +185,8 @@
     },
     "Browns_Ravens": {
       "teams": {
-        "Browns": 41,
-        "Ravens": 59
+        "Browns": 40,
+        "Ravens": 60
       },
       "eventTicker": "KXNFLGAME-26DEC27CLEBAL"
     },
