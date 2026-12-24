@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T05:00:41.283Z",
+  "updated": "2026-12-24T13:18:59.571Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     16,
@@ -16,8 +16,8 @@
       "prob": 77,
       "source": "kalshi",
       "opponent": "Indianapolis Colts",
-      "crowdPct": 11.71,
-      "ev": 0.01638297872340419
+      "crowdPct": 11.25,
+      "ev": 0.01711111111111068
     },
     "fullSeasonPlan": {
       "16": {
@@ -25,8 +25,8 @@
         "prob": 77,
         "source": "kalshi",
         "opponent": "Indianapolis Colts",
-        "crowdPct": 11.71,
-        "ev": 0.01638297872340419
+        "crowdPct": 11.25,
+        "ev": 0.01711111111111068
       },
       "17": {
         "team": "Buffalo Bills",
@@ -51,8 +51,8 @@
       "prob": 77,
       "source": "kalshi",
       "opponent": "Indianapolis Colts",
-      "crowdPct": 11.71,
-      "ev": 0.01638297872340419
+      "crowdPct": 11.25,
+      "ev": 0.01711111111111068
     },
     "fullSeasonPlan": {
       "16": {
@@ -60,8 +60,8 @@
         "prob": 77,
         "source": "kalshi",
         "opponent": "Indianapolis Colts",
-        "crowdPct": 11.71,
-        "ev": 0.01638297872340419
+        "crowdPct": 11.25,
+        "ev": 0.01711111111111068
       },
       "17": {
         "team": "Buffalo Bills",
