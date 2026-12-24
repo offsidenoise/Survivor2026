@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T02:42:51.368Z",
+  "updated": "2026-12-24T04:59:16.878Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
@@ -80,15 +80,15 @@
     },
     "Panthers_Seahawks": {
       "teams": {
-        "Seahawks": 64,
-        "Panthers": 36
+        "Seahawks": 63,
+        "Panthers": 37
       },
       "eventTicker": "KXNFLGAME-27JAN03SEACAR"
     },
     "Falcons_Saints": {
       "teams": {
-        "Saints": 47,
-        "Falcons": 53
+        "Saints": 48,
+        "Falcons": 52
       },
       "eventTicker": "KXNFLGAME-27JAN03NOATL"
     },
@@ -101,15 +101,15 @@
     },
     "Cowboys_Giants": {
       "teams": {
-        "Giants": 45,
-        "Cowboys": 55
+        "Giants": 46,
+        "Cowboys": 54
       },
       "eventTicker": "KXNFLGAME-27JAN03NYGDAL"
     },
     "Bengals_Ravens": {
       "teams": {
-        "Bengals": 72,
-        "Ravens": 28
+        "Bengals": 73,
+        "Ravens": 27
       },
       "eventTicker": "KXNFLGAME-26DEC31BALCIN"
     },
@@ -136,8 +136,8 @@
     },
     "Bengals_Colts": {
       "teams": {
-        "Colts": 24,
-        "Bengals": 76
+        "Colts": 23,
+        "Bengals": 77
       },
       "eventTicker": "KXNFLGAME-26DEC26CININD"
     },
@@ -171,8 +171,8 @@
     },
     "Jets_Patriots": {
       "teams": {
-        "Jets": 56,
-        "Patriots": 44
+        "Jets": 57,
+        "Patriots": 43
       },
       "eventTicker": "KXNFLGAME-26DEC27NENYJ"
     },
