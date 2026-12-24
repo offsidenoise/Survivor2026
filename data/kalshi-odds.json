@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-24T13:18:01.894Z",
+  "updated": "2026-12-24T16:47:20.199Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
-        "Patriots": 40,
-        "Broncos": 60
+        "Patriots": 39,
+        "Broncos": 61
       },
       "eventTicker": "KXNFLGAME-27JAN03DENNE"
     },
     "Buccaneers_Rams": {
       "teams": {
-        "Buccaneers": 34,
-        "Rams": 66
+        "Buccaneers": 33,
+        "Rams": 67
       },
       "eventTicker": "KXNFLGAME-27JAN03LARTB"
     },
     "Chargers_Chiefs": {
       "teams": {
-        "Chargers": 21,
-        "Chiefs": 79
+        "Chargers": 20,
+        "Chiefs": 80
       },
       "eventTicker": "KXNFLGAME-27JAN02KCLAC"
     },
@@ -38,8 +38,8 @@
     },
     "49ers_Eagles": {
       "teams": {
-        "49ers": 91,
-        "Eagles": 9
+        "49ers": 90,
+        "Eagles": 10
       },
       "eventTicker": "KXNFLGAME-27JAN03PHISF"
     },
@@ -59,8 +59,8 @@
     },
     "Jets_Vikings": {
       "teams": {
-        "Jets": 34,
-        "Vikings": 66
+        "Jets": 35,
+        "Vikings": 65
       },
       "eventTicker": "KXNFLGAME-27JAN03MINNYJ"
     },
@@ -80,15 +80,15 @@
     },
     "Panthers_Seahawks": {
       "teams": {
-        "Seahawks": 65,
-        "Panthers": 35
+        "Seahawks": 64,
+        "Panthers": 36
       },
       "eventTicker": "KXNFLGAME-27JAN03SEACAR"
     },
     "Falcons_Saints": {
       "teams": {
-        "Saints": 48,
-        "Falcons": 52
+        "Saints": 47,
+        "Falcons": 53
       },
       "eventTicker": "KXNFLGAME-27JAN03NOATL"
     },
@@ -164,15 +164,15 @@
     },
     "Raiders_Titans": {
       "teams": {
-        "Titans": 42,
-        "Raiders": 58
+        "Titans": 41,
+        "Raiders": 59
       },
       "eventTicker": "KXNFLGAME-26DEC27TENLV"
     },
     "Jets_Patriots": {
       "teams": {
-        "Jets": 57,
-        "Patriots": 43
+        "Jets": 56,
+        "Patriots": 44
       },
       "eventTicker": "KXNFLGAME-26DEC27NENYJ"
     },
@@ -220,8 +220,8 @@
     },
     "Eagles_Texans": {
       "teams": {
-        "Eagles": 25,
-        "Texans": 75
+        "Eagles": 27,
+        "Texans": 73
       },
       "eventTicker": "KXNFLGAME-26DEC24HOUPHI"
     }
