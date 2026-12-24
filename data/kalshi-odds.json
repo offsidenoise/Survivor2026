@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T16:47:20.199Z",
+  "updated": "2026-12-24T21:40:37.041Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
@@ -10,15 +10,15 @@
     },
     "Buccaneers_Rams": {
       "teams": {
-        "Buccaneers": 33,
-        "Rams": 67
+        "Buccaneers": 34,
+        "Rams": 66
       },
       "eventTicker": "KXNFLGAME-27JAN03LARTB"
     },
     "Chargers_Chiefs": {
       "teams": {
-        "Chargers": 20,
-        "Chiefs": 80
+        "Chargers": 21,
+        "Chiefs": 79
       },
       "eventTicker": "KXNFLGAME-27JAN02KCLAC"
     },
@@ -31,8 +31,8 @@
     },
     "Packers_Texans": {
       "teams": {
-        "Texans": 33,
-        "Packers": 67
+        "Texans": 34,
+        "Packers": 66
       },
       "eventTicker": "KXNFLGAME-27JAN04HOUGB"
     },
@@ -66,8 +66,8 @@
     },
     "Bills_Dolphins": {
       "teams": {
-        "Dolphins": 9,
-        "Bills": 91
+        "Dolphins": 10,
+        "Bills": 90
       },
       "eventTicker": "KXNFLGAME-27JAN03BUFMIA"
     },
@@ -80,8 +80,8 @@
     },
     "Panthers_Seahawks": {
       "teams": {
-        "Seahawks": 64,
-        "Panthers": 36
+        "Seahawks": 65,
+        "Panthers": 35
       },
       "eventTicker": "KXNFLGAME-27JAN03SEACAR"
     },
@@ -94,8 +94,8 @@
     },
     "Steelers_Titans": {
       "teams": {
-        "Titans": 45,
-        "Steelers": 55
+        "Titans": 46,
+        "Steelers": 54
       },
       "eventTicker": "KXNFLGAME-27JAN03PITTEN"
     },
@@ -108,15 +108,15 @@
     },
     "Bengals_Ravens": {
       "teams": {
-        "Bengals": 74,
-        "Ravens": 26
+        "Bengals": 73,
+        "Ravens": 27
       },
       "eventTicker": "KXNFLGAME-26DEC31BALCIN"
     },
     "Panthers_Steelers": {
       "teams": {
-        "Steelers": 40,
-        "Panthers": 60
+        "Steelers": 41,
+        "Panthers": 59
       },
       "eventTicker": "KXNFLGAME-26DEC27CARPIT"
     },
@@ -157,8 +157,8 @@
     },
     "49ers_Chiefs": {
       "teams": {
-        "49ers": 62,
-        "Chiefs": 38
+        "49ers": 61,
+        "Chiefs": 39
       },
       "eventTicker": "KXNFLGAME-26DEC27SFKC"
     },
@@ -171,8 +171,8 @@
     },
     "Jets_Patriots": {
       "teams": {
-        "Jets": 56,
-        "Patriots": 44
+        "Jets": 57,
+        "Patriots": 43
       },
       "eventTicker": "KXNFLGAME-26DEC27NENYJ"
     },
@@ -220,8 +220,8 @@
     },
     "Eagles_Texans": {
       "teams": {
-        "Eagles": 27,
-        "Texans": 73
+        "Eagles": 28,
+        "Texans": 72
       },
       "eventTicker": "KXNFLGAME-26DEC24HOUPHI"
     }
