@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T22:31:52.822Z",
+  "updated": "2026-12-25T04:47:51.170Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     16,
@@ -12,21 +12,17 @@
   "originalRecommendation": {
     "week": 16,
     "pick": {
-      "team": "Cincinnati Bengals",
-      "prob": 77,
-      "source": "kalshi",
-      "opponent": "Indianapolis Colts",
-      "crowdPct": 11.25,
-      "ev": 0.017111111111111063
+      "team": "Houston Texans",
+      "prob": 100,
+      "source": "final-result",
+      "opponent": "Philadelphia Eagles"
     },
     "fullSeasonPlan": {
       "16": {
-        "team": "Cincinnati Bengals",
-        "prob": 77,
-        "source": "kalshi",
-        "opponent": "Indianapolis Colts",
-        "crowdPct": 11.25,
-        "ev": 0.017111111111111063
+        "team": "Houston Texans",
+        "prob": 100,
+        "source": "final-result",
+        "opponent": "Philadelphia Eagles"
       },
       "17": {
         "team": "Buffalo Bills",
@@ -47,21 +43,17 @@
   "crowdAdjustedRecommendation": {
     "week": 16,
     "pick": {
-      "team": "Cincinnati Bengals",
-      "prob": 77,
-      "source": "kalshi",
-      "opponent": "Indianapolis Colts",
-      "crowdPct": 11.25,
-      "ev": 0.017111111111111063
+      "team": "Houston Texans",
+      "prob": 100,
+      "source": "final-result",
+      "opponent": "Philadelphia Eagles"
     },
     "fullSeasonPlan": {
       "16": {
-        "team": "Cincinnati Bengals",
-        "prob": 77,
-        "source": "kalshi",
-        "opponent": "Indianapolis Colts",
-        "crowdPct": 11.25,
-        "ev": 0.017111111111111063
+        "team": "Houston Texans",
+        "prob": 100,
+        "source": "final-result",
+        "opponent": "Philadelphia Eagles"
       },
       "17": {
         "team": "Buffalo Bills",
