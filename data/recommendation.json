@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T04:47:51.170Z",
+  "updated": "2026-12-25T13:08:05.545Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     16,
@@ -33,7 +33,7 @@
       },
       "18": {
         "team": "San Francisco 49ers",
-        "prob": 96.493,
+        "prob": 96.134,
         "source": "powerindex",
         "opponent": "Arizona Cardinals",
         "crowdPct": null
@@ -64,7 +64,7 @@
       },
       "18": {
         "team": "San Francisco 49ers",
-        "prob": 96.493,
+        "prob": 96.134,
         "source": "powerindex",
         "opponent": "Arizona Cardinals",
         "crowdPct": null
