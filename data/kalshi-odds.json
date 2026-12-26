@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T04:43:37.451Z",
+  "updated": "2026-12-26T07:27:20.191Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
@@ -10,22 +10,22 @@
     },
     "Buccaneers_Rams": {
       "teams": {
-        "Buccaneers": 37,
-        "Rams": 63
+        "Buccaneers": 38,
+        "Rams": 62
       },
       "eventTicker": "KXNFLGAME-27JAN03LARTB"
     },
     "Chargers_Chiefs": {
       "teams": {
-        "Chargers": 21,
-        "Chiefs": 79
+        "Chargers": 20,
+        "Chiefs": 80
       },
       "eventTicker": "KXNFLGAME-27JAN02KCLAC"
     },
     "Commanders_Jaguars": {
       "teams": {
-        "Commanders": 23,
-        "Jaguars": 77
+        "Commanders": 24,
+        "Jaguars": 76
       },
       "eventTicker": "KXNFLGAME-27JAN02WASJAC"
     },
@@ -45,8 +45,8 @@
     },
     "Bears_Lions": {
       "teams": {
-        "Lions": 37,
-        "Bears": 63
+        "Lions": 38,
+        "Bears": 62
       },
       "eventTicker": "KXNFLGAME-27JAN03DETCHI"
     },
@@ -80,8 +80,8 @@
     },
     "Panthers_Seahawks": {
       "teams": {
-        "Seahawks": 67,
-        "Panthers": 33
+        "Seahawks": 65,
+        "Panthers": 35
       },
       "eventTicker": "KXNFLGAME-27JAN03SEACAR"
     },
@@ -101,8 +101,8 @@
     },
     "Cowboys_Giants": {
       "teams": {
-        "Giants": 46,
-        "Cowboys": 54
+        "Giants": 45,
+        "Cowboys": 55
       },
       "eventTicker": "KXNFLGAME-27JAN03NYGDAL"
     },
@@ -122,8 +122,8 @@
     },
     "Buccaneers_Falcons": {
       "teams": {
-        "Buccaneers": 60,
-        "Falcons": 40
+        "Buccaneers": 61,
+        "Falcons": 39
       },
       "eventTicker": "KXNFLGAME-26DEC27TBATL"
     },
@@ -136,8 +136,8 @@
     },
     "Bengals_Colts": {
       "teams": {
-        "Colts": 22,
-        "Bengals": 78
+        "Colts": 21,
+        "Bengals": 79
       },
       "eventTicker": "KXNFLGAME-26DEC26CININD"
     },
@@ -157,8 +157,8 @@
     },
     "49ers_Chiefs": {
       "teams": {
-        "49ers": 60,
-        "Chiefs": 40
+        "49ers": 59,
+        "Chiefs": 41
       },
       "eventTicker": "KXNFLGAME-26DEC27SFKC"
     },
