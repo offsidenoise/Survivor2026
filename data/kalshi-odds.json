@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-25T22:30:10.658Z",
+  "updated": "2026-12-26T01:19:31.852Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
-        "Patriots": 40,
-        "Broncos": 60
+        "Patriots": 39,
+        "Broncos": 61
       },
       "eventTicker": "KXNFLGAME-27JAN03DENNE"
     },
     "Buccaneers_Rams": {
       "teams": {
-        "Buccaneers": 34,
-        "Rams": 66
+        "Buccaneers": 35,
+        "Rams": 65
       },
       "eventTicker": "KXNFLGAME-27JAN03LARTB"
     },
@@ -38,15 +38,15 @@
     },
     "49ers_Eagles": {
       "teams": {
-        "49ers": 91,
-        "Eagles": 9
+        "49ers": 90,
+        "Eagles": 10
       },
       "eventTicker": "KXNFLGAME-27JAN03PHISF"
     },
     "Bears_Lions": {
       "teams": {
-        "Lions": 38,
-        "Bears": 62
+        "Lions": 37,
+        "Bears": 63
       },
       "eventTicker": "KXNFLGAME-27JAN03DETCHI"
     },
@@ -59,8 +59,8 @@
     },
     "Jets_Vikings": {
       "teams": {
-        "Jets": 36,
-        "Vikings": 64
+        "Jets": 35,
+        "Vikings": 65
       },
       "eventTicker": "KXNFLGAME-27JAN03MINNYJ"
     },
@@ -80,22 +80,22 @@
     },
     "Panthers_Seahawks": {
       "teams": {
-        "Seahawks": 63,
-        "Panthers": 37
+        "Seahawks": 65,
+        "Panthers": 35
       },
       "eventTicker": "KXNFLGAME-27JAN03SEACAR"
     },
     "Falcons_Saints": {
       "teams": {
-        "Saints": 46,
-        "Falcons": 54
+        "Saints": 47,
+        "Falcons": 53
       },
       "eventTicker": "KXNFLGAME-27JAN03NOATL"
     },
     "Steelers_Titans": {
       "teams": {
-        "Titans": 46,
-        "Steelers": 54
+        "Titans": 45,
+        "Steelers": 55
       },
       "eventTicker": "KXNFLGAME-27JAN03PITTEN"
     },
@@ -150,8 +150,8 @@
     },
     "Cowboys_Jaguars": {
       "teams": {
-        "Jaguars": 64,
-        "Cowboys": 36
+        "Jaguars": 65,
+        "Cowboys": 35
       },
       "eventTicker": "KXNFLGAME-26DEC27JACDAL"
     },
@@ -199,17 +199,10 @@
     },
     "Rams_Seahawks": {
       "teams": {
-        "Seahawks": 65,
-        "Rams": 35
+        "Seahawks": 63,
+        "Rams": 37
       },
       "eventTicker": "KXNFLGAME-26DEC25LARSEA"
-    },
-    "Bills_Broncos": {
-      "teams": {
-        "Broncos": 34,
-        "Bills": 66
-      },
-      "eventTicker": "KXNFLGAME-26DEC25BUFDEN"
     }
   },
   "unmapped": []
