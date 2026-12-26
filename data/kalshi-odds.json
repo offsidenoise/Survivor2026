@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T01:19:31.852Z",
+  "updated": "2026-12-26T04:43:37.451Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
@@ -10,8 +10,8 @@
     },
     "Buccaneers_Rams": {
       "teams": {
-        "Buccaneers": 35,
-        "Rams": 65
+        "Buccaneers": 37,
+        "Rams": 63
       },
       "eventTicker": "KXNFLGAME-27JAN03LARTB"
     },
@@ -24,8 +24,8 @@
     },
     "Commanders_Jaguars": {
       "teams": {
-        "Commanders": 24,
-        "Jaguars": 76
+        "Commanders": 23,
+        "Jaguars": 77
       },
       "eventTicker": "KXNFLGAME-27JAN02WASJAC"
     },
@@ -59,8 +59,8 @@
     },
     "Jets_Vikings": {
       "teams": {
-        "Jets": 35,
-        "Vikings": 65
+        "Jets": 36,
+        "Vikings": 64
       },
       "eventTicker": "KXNFLGAME-27JAN03MINNYJ"
     },
@@ -73,15 +73,15 @@
     },
     "Browns_Colts": {
       "teams": {
-        "Colts": 30,
-        "Browns": 70
+        "Colts": 29,
+        "Browns": 71
       },
       "eventTicker": "KXNFLGAME-27JAN03INDCLE"
     },
     "Panthers_Seahawks": {
       "teams": {
-        "Seahawks": 65,
-        "Panthers": 35
+        "Seahawks": 67,
+        "Panthers": 33
       },
       "eventTicker": "KXNFLGAME-27JAN03SEACAR"
     },
@@ -94,8 +94,8 @@
     },
     "Steelers_Titans": {
       "teams": {
-        "Titans": 45,
-        "Steelers": 55
+        "Titans": 46,
+        "Steelers": 54
       },
       "eventTicker": "KXNFLGAME-27JAN03PITTEN"
     },
@@ -171,8 +171,8 @@
     },
     "Jets_Patriots": {
       "teams": {
-        "Jets": 57,
-        "Patriots": 43
+        "Jets": 58,
+        "Patriots": 42
       },
       "eventTicker": "KXNFLGAME-26DEC27NENYJ"
     },
@@ -185,8 +185,8 @@
     },
     "Browns_Ravens": {
       "teams": {
-        "Browns": 40,
-        "Ravens": 60
+        "Browns": 39,
+        "Ravens": 61
       },
       "eventTicker": "KXNFLGAME-26DEC27CLEBAL"
     },
@@ -196,13 +196,6 @@
         "Cardinals": 28
       },
       "eventTicker": "KXNFLGAME-26DEC27ARINO"
-    },
-    "Rams_Seahawks": {
-      "teams": {
-        "Seahawks": 63,
-        "Rams": 37
-      },
-      "eventTicker": "KXNFLGAME-26DEC25LARSEA"
     }
   },
   "unmapped": []
