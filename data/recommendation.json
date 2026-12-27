@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:43:43.372Z",
+  "updated": "2026-12-27T21:55:18.054Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     16,
@@ -26,7 +26,7 @@
       },
       "17": {
         "team": "Buffalo Bills",
-        "prob": 90,
+        "prob": 88,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
@@ -57,7 +57,7 @@
       },
       "17": {
         "team": "Buffalo Bills",
-        "prob": 90,
+        "prob": 88,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
