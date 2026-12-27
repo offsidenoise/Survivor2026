@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:42:42.392Z",
+  "updated": "2026-12-27T15:39:17.239Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
@@ -45,15 +45,15 @@
     },
     "Bears_Lions": {
       "teams": {
-        "Lions": 38,
-        "Bears": 62
+        "Lions": 39,
+        "Bears": 61
       },
       "eventTicker": "KXNFLGAME-27JAN03DETCHI"
     },
     "Cardinals_Raiders": {
       "teams": {
-        "Raiders": 62,
-        "Cardinals": 38
+        "Raiders": 63,
+        "Cardinals": 37
       },
       "eventTicker": "KXNFLGAME-27JAN03LVARI"
     },
@@ -66,8 +66,8 @@
     },
     "Bills_Dolphins": {
       "teams": {
-        "Dolphins": 10,
-        "Bills": 90
+        "Dolphins": 11,
+        "Bills": 89
       },
       "eventTicker": "KXNFLGAME-27JAN03BUFMIA"
     },
@@ -94,29 +94,29 @@
     },
     "Steelers_Titans": {
       "teams": {
-        "Titans": 46,
-        "Steelers": 54
+        "Titans": 45,
+        "Steelers": 55
       },
       "eventTicker": "KXNFLGAME-27JAN03PITTEN"
     },
     "Cowboys_Giants": {
       "teams": {
-        "Giants": 46,
-        "Cowboys": 54
+        "Giants": 48,
+        "Cowboys": 52
       },
       "eventTicker": "KXNFLGAME-27JAN03NYGDAL"
     },
     "Bengals_Ravens": {
       "teams": {
-        "Bengals": 75,
-        "Ravens": 25
+        "Bengals": 76,
+        "Ravens": 24
       },
       "eventTicker": "KXNFLGAME-26DEC31BALCIN"
     },
     "Panthers_Steelers": {
       "teams": {
-        "Steelers": 41,
-        "Panthers": 59
+        "Steelers": 39,
+        "Panthers": 61
       },
       "eventTicker": "KXNFLGAME-26DEC27CARPIT"
     },
@@ -136,8 +136,8 @@
     },
     "Cowboys_Jaguars": {
       "teams": {
-        "Jaguars": 63,
-        "Cowboys": 37
+        "Jaguars": 62,
+        "Cowboys": 38
       },
       "eventTicker": "KXNFLGAME-26DEC27JACDAL"
     },
@@ -178,8 +178,8 @@
     },
     "Cardinals_Saints": {
       "teams": {
-        "Saints": 73,
-        "Cardinals": 27
+        "Saints": 75,
+        "Cardinals": 25
       },
       "eventTicker": "KXNFLGAME-26DEC27ARINO"
     }
