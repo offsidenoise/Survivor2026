@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T04:30:17.505Z",
+  "updated": "2026-12-27T08:37:42.744Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
@@ -10,8 +10,8 @@
     },
     "Buccaneers_Rams": {
       "teams": {
-        "Buccaneers": 38,
-        "Rams": 62
+        "Buccaneers": 36,
+        "Rams": 64
       },
       "eventTicker": "KXNFLGAME-27JAN03LARTB"
     },
@@ -24,8 +24,8 @@
     },
     "Commanders_Jaguars": {
       "teams": {
-        "Commanders": 26,
-        "Jaguars": 74
+        "Commanders": 25,
+        "Jaguars": 75
       },
       "eventTicker": "KXNFLGAME-27JAN02WASJAC"
     },
@@ -45,8 +45,8 @@
     },
     "Bears_Lions": {
       "teams": {
-        "Lions": 38,
-        "Bears": 62
+        "Lions": 39,
+        "Bears": 61
       },
       "eventTicker": "KXNFLGAME-27JAN03DETCHI"
     },
@@ -59,8 +59,8 @@
     },
     "Jets_Vikings": {
       "teams": {
-        "Jets": 38,
-        "Vikings": 62
+        "Jets": 40,
+        "Vikings": 60
       },
       "eventTicker": "KXNFLGAME-27JAN03MINNYJ"
     },
@@ -80,8 +80,8 @@
     },
     "Panthers_Seahawks": {
       "teams": {
-        "Seahawks": 67,
-        "Panthers": 33
+        "Seahawks": 66,
+        "Panthers": 34
       },
       "eventTicker": "KXNFLGAME-27JAN03SEACAR"
     },
@@ -101,8 +101,8 @@
     },
     "Cowboys_Giants": {
       "teams": {
-        "Giants": 46,
-        "Cowboys": 54
+        "Giants": 47,
+        "Cowboys": 53
       },
       "eventTicker": "KXNFLGAME-27JAN03NYGDAL"
     },
@@ -157,8 +157,8 @@
     },
     "Jets_Patriots": {
       "teams": {
-        "Jets": 56,
-        "Patriots": 44
+        "Jets": 55,
+        "Patriots": 45
       },
       "eventTicker": "KXNFLGAME-26DEC27NENYJ"
     },
@@ -171,15 +171,15 @@
     },
     "Browns_Ravens": {
       "teams": {
-        "Browns": 40,
-        "Ravens": 60
+        "Browns": 41,
+        "Ravens": 59
       },
       "eventTicker": "KXNFLGAME-26DEC27CLEBAL"
     },
     "Cardinals_Saints": {
       "teams": {
-        "Saints": 72,
-        "Cardinals": 28
+        "Saints": 73,
+        "Cardinals": 27
       },
       "eventTicker": "KXNFLGAME-26DEC27ARINO"
     }
