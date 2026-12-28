@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T12:13:59.084Z",
+  "updated": "2026-12-28T15:39:54.516Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
@@ -80,8 +80,8 @@
     },
     "Panthers_Seahawks": {
       "teams": {
-        "Seahawks": 63,
-        "Panthers": 37
+        "Seahawks": 62,
+        "Panthers": 38
       },
       "eventTicker": "KXNFLGAME-27JAN03SEACAR"
     },
@@ -94,8 +94,8 @@
     },
     "Steelers_Titans": {
       "teams": {
-        "Titans": 45,
-        "Steelers": 55
+        "Titans": 46,
+        "Steelers": 54
       },
       "eventTicker": "KXNFLGAME-27JAN03PITTEN"
     },
