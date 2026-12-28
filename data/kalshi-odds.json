@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-28T15:39:54.516Z",
+  "updated": "2026-12-28T22:39:59.320Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
-        "Patriots": 39,
-        "Broncos": 61
+        "Patriots": 40,
+        "Broncos": 60
       },
       "eventTicker": "KXNFLGAME-27JAN03DENNE"
     },
@@ -17,8 +17,8 @@
     },
     "Chargers_Chiefs": {
       "teams": {
-        "Chargers": 22,
-        "Chiefs": 78
+        "Chargers": 24,
+        "Chiefs": 76
       },
       "eventTicker": "KXNFLGAME-27JAN02KCLAC"
     },
@@ -31,8 +31,8 @@
     },
     "Packers_Texans": {
       "teams": {
-        "Texans": 36,
-        "Packers": 64
+        "Texans": 37,
+        "Packers": 63
       },
       "eventTicker": "KXNFLGAME-27JAN04HOUGB"
     },
@@ -45,8 +45,8 @@
     },
     "Bears_Lions": {
       "teams": {
-        "Lions": 37,
-        "Bears": 63
+        "Lions": 36,
+        "Bears": 64
       },
       "eventTicker": "KXNFLGAME-27JAN03DETCHI"
     },
@@ -59,8 +59,8 @@
     },
     "Jets_Vikings": {
       "teams": {
-        "Jets": 35,
-        "Vikings": 65
+        "Jets": 34,
+        "Vikings": 66
       },
       "eventTicker": "KXNFLGAME-27JAN03MINNYJ"
     },
@@ -73,8 +73,8 @@
     },
     "Browns_Colts": {
       "teams": {
-        "Colts": 31,
-        "Browns": 69
+        "Colts": 32,
+        "Browns": 68
       },
       "eventTicker": "KXNFLGAME-27JAN03INDCLE"
     },
@@ -87,8 +87,8 @@
     },
     "Falcons_Saints": {
       "teams": {
-        "Saints": 59,
-        "Falcons": 41
+        "Saints": 60,
+        "Falcons": 40
       },
       "eventTicker": "KXNFLGAME-27JAN03NOATL"
     },
