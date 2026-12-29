@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T14:36:28.227Z",
+  "updated": "2026-12-29T20:41:53.690Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
@@ -17,15 +17,15 @@
     },
     "Chargers_Chiefs": {
       "teams": {
-        "Chargers": 25,
-        "Chiefs": 75
+        "Chargers": 24,
+        "Chiefs": 76
       },
       "eventTicker": "KXNFLGAME-27JAN02KCLAC"
     },
     "Commanders_Jaguars": {
       "teams": {
-        "Commanders": 26,
-        "Jaguars": 74
+        "Commanders": 27,
+        "Jaguars": 73
       },
       "eventTicker": "KXNFLGAME-27JAN02WASJAC"
     },
@@ -45,8 +45,8 @@
     },
     "Bears_Lions": {
       "teams": {
-        "Lions": 36,
-        "Bears": 64
+        "Lions": 35,
+        "Bears": 65
       },
       "eventTicker": "KXNFLGAME-27JAN03DETCHI"
     },
@@ -101,15 +101,15 @@
     },
     "Cowboys_Giants": {
       "teams": {
-        "Giants": 41,
-        "Cowboys": 59
+        "Giants": 40,
+        "Cowboys": 60
       },
       "eventTicker": "KXNFLGAME-27JAN03NYGDAL"
     },
     "Bengals_Ravens": {
       "teams": {
-        "Bengals": 78,
-        "Ravens": 22
+        "Bengals": 79,
+        "Ravens": 21
       },
       "eventTicker": "KXNFLGAME-26DEC31BALCIN"
     }
