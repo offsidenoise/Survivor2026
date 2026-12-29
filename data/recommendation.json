@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T01:31:51.208Z",
+  "updated": "2026-12-29T14:37:29.839Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     16,
@@ -8,7 +8,7 @@
   ],
   "powerIndexHealthy": true,
   "yahooCrowdHealthy": true,
-  "evHealthy": true,
+  "evHealthy": false,
   "originalRecommendation": {
     "week": 16,
     "pick": {
@@ -26,14 +26,14 @@
       },
       "17": {
         "team": "Buffalo Bills",
-        "prob": 90,
+        "prob": 91,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "18": {
         "team": "San Francisco 49ers",
-        "prob": 97.18599999999999,
+        "prob": 97.34,
         "source": "powerindex",
         "opponent": "Arizona Cardinals",
         "crowdPct": null
@@ -57,14 +57,14 @@
       },
       "17": {
         "team": "Buffalo Bills",
-        "prob": 90,
+        "prob": 91,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": null
       },
       "18": {
         "team": "San Francisco 49ers",
-        "prob": 97.18599999999999,
+        "prob": 97.34,
         "source": "powerindex",
         "opponent": "Arizona Cardinals",
         "crowdPct": null
