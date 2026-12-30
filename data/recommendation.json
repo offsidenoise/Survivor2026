@@ -1,35 +1,31 @@
 {
-  "updated": "2026-12-30T05:06:02.340Z",
+  "updated": "2026-12-30T13:43:57.289Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
-    16,
     17,
     18
   ],
   "powerIndexHealthy": true,
   "yahooCrowdHealthy": true,
-  "evHealthy": false,
+  "evHealthy": true,
   "originalRecommendation": {
-    "week": 16,
+    "week": 17,
     "pick": {
-      "team": "Seattle Seahawks",
-      "prob": 100,
-      "source": "final-result",
-      "opponent": "Los Angeles Rams"
+      "team": "Buffalo Bills",
+      "prob": 91,
+      "source": "kalshi",
+      "opponent": "Miami Dolphins",
+      "crowdPct": 18.57,
+      "ev": 0.02068181818181819
     },
     "fullSeasonPlan": {
-      "16": {
-        "team": "Seattle Seahawks",
-        "prob": 100,
-        "source": "final-result",
-        "opponent": "Los Angeles Rams"
-      },
       "17": {
         "team": "Buffalo Bills",
         "prob": 91,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
-        "crowdPct": null
+        "crowdPct": 18.57,
+        "ev": 0.02068181818181819
       },
       "18": {
         "team": "San Francisco 49ers",
@@ -41,26 +37,23 @@
     }
   },
   "crowdAdjustedRecommendation": {
-    "week": 16,
+    "week": 17,
     "pick": {
-      "team": "Seattle Seahawks",
-      "prob": 100,
-      "source": "final-result",
-      "opponent": "Los Angeles Rams"
+      "team": "Buffalo Bills",
+      "prob": 91,
+      "source": "kalshi",
+      "opponent": "Miami Dolphins",
+      "crowdPct": 18.57,
+      "ev": 0.02068181818181819
     },
     "fullSeasonPlan": {
-      "16": {
-        "team": "Seattle Seahawks",
-        "prob": 100,
-        "source": "final-result",
-        "opponent": "Los Angeles Rams"
-      },
       "17": {
         "team": "Buffalo Bills",
         "prob": 91,
         "source": "kalshi",
         "opponent": "Miami Dolphins",
-        "crowdPct": null
+        "crowdPct": 18.57,
+        "ev": 0.02068181818181819
       },
       "18": {
         "team": "San Francisco 49ers",

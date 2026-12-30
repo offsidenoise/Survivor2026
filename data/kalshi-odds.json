@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T08:40:51.725Z",
+  "updated": "2026-12-30T13:42:58.472Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
@@ -45,8 +45,8 @@
     },
     "Bears_Lions": {
       "teams": {
-        "Lions": 34,
-        "Bears": 66
+        "Lions": 33,
+        "Bears": 67
       },
       "eventTicker": "KXNFLGAME-27JAN03DETCHI"
     },
