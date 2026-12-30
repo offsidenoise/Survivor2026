@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-30T22:28:06.612Z",
+  "updated": "2026-12-30T23:17:12.482Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
-        "Patriots": 41,
-        "Broncos": 59
+        "Patriots": 42,
+        "Broncos": 58
       },
       "eventTicker": "KXNFLGAME-27JAN03DENNE"
     },
@@ -87,8 +87,8 @@
     },
     "Falcons_Saints": {
       "teams": {
-        "Saints": 57,
-        "Falcons": 43
+        "Saints": 56,
+        "Falcons": 44
       },
       "eventTicker": "KXNFLGAME-27JAN03NOATL"
     },
