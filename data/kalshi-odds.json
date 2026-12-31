@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T05:08:50.341Z",
+  "updated": "2026-12-31T10:32:52.798Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
@@ -24,8 +24,8 @@
     },
     "Commanders_Jaguars": {
       "teams": {
-        "Commanders": 27,
-        "Jaguars": 73
+        "Commanders": 26,
+        "Jaguars": 74
       },
       "eventTicker": "KXNFLGAME-27JAN02WASJAC"
     },
@@ -101,8 +101,8 @@
     },
     "Cowboys_Giants": {
       "teams": {
-        "Giants": 41,
-        "Cowboys": 59
+        "Giants": 42,
+        "Cowboys": 58
       },
       "eventTicker": "KXNFLGAME-27JAN03NYGDAL"
     },
