@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-30T23:18:36.286Z",
+  "updated": "2026-12-31T05:10:08.970Z",
   "verifiedThisRun": true,
   "gamesAttempted": 272,
-  "gamesSucceeded": 272,
+  "gamesSucceeded": 269,
   "predictions": {
     "401872656": {
       "awayProb": 38.578,
@@ -540,10 +540,6 @@
       "awayProb": 43.052,
       "homeProb": 56.602
     },
-    "401873050": {
-      "awayProb": 37.134,
-      "homeProb": 62.568
-    },
     "401873051": {
       "awayProb": 65.613,
       "homeProb": 34.113
@@ -551,10 +547,6 @@
     "401873052": {
       "awayProb": 49.46,
       "homeProb": 50.143
-    },
-    "401873053": {
-      "awayProb": 47.003,
-      "homeProb": 52.62
     },
     "401873054": {
       "awayProb": 82.589,
@@ -631,10 +623,6 @@
     "401873072": {
       "awayProb": 38.566,
       "homeProb": 61.124
-    },
-    "401873073": {
-      "awayProb": 19.356,
-      "homeProb": 80.489
     },
     "401873074": {
       "awayProb": 36.321,

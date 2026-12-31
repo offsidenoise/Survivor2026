@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:18:36.383Z",
+  "updated": "2026-12-31T05:10:09.039Z",
   "usedTeamsConsidered": [],
   "remainingWeeks": [
     17,
@@ -16,7 +16,7 @@
       "source": "kalshi",
       "opponent": "Miami Dolphins",
       "crowdPct": 18.57,
-      "ev": 0.020681818181818256
+      "ev": 0.020681818181818395
     },
     "fullSeasonPlan": {
       "17": {
@@ -25,7 +25,7 @@
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": 18.57,
-        "ev": 0.020681818181818256
+        "ev": 0.020681818181818395
       },
       "18": {
         "team": "San Francisco 49ers",
@@ -44,7 +44,7 @@
       "source": "kalshi",
       "opponent": "Miami Dolphins",
       "crowdPct": 18.57,
-      "ev": 0.020681818181818256
+      "ev": 0.020681818181818395
     },
     "fullSeasonPlan": {
       "17": {
@@ -53,7 +53,7 @@
         "source": "kalshi",
         "opponent": "Miami Dolphins",
         "crowdPct": 18.57,
-        "ev": 0.020681818181818256
+        "ev": 0.020681818181818395
       },
       "18": {
         "team": "San Francisco 49ers",

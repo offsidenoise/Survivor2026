@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-31T02:58:41.244Z",
+  "updated": "2026-12-31T05:08:50.341Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
-        "Patriots": 41,
-        "Broncos": 59
+        "Patriots": 42,
+        "Broncos": 58
       },
       "eventTicker": "KXNFLGAME-27JAN03DENNE"
     },
@@ -73,8 +73,8 @@
     },
     "Browns_Colts": {
       "teams": {
-        "Colts": 31,
-        "Browns": 69
+        "Colts": 29,
+        "Browns": 71
       },
       "eventTicker": "KXNFLGAME-27JAN03INDCLE"
     },
