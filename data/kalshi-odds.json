@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-30T23:17:12.482Z",
+  "updated": "2026-12-31T02:58:41.244Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
-        "Patriots": 42,
-        "Broncos": 58
+        "Patriots": 41,
+        "Broncos": 59
       },
       "eventTicker": "KXNFLGAME-27JAN03DENNE"
     },
@@ -45,8 +45,8 @@
     },
     "Bears_Lions": {
       "teams": {
-        "Lions": 33,
-        "Bears": 67
+        "Lions": 32,
+        "Bears": 68
       },
       "eventTicker": "KXNFLGAME-27JAN03DETCHI"
     },
@@ -101,8 +101,8 @@
     },
     "Cowboys_Giants": {
       "teams": {
-        "Giants": 39,
-        "Cowboys": 61
+        "Giants": 41,
+        "Cowboys": 59
       },
       "eventTicker": "KXNFLGAME-27JAN03NYGDAL"
     },
