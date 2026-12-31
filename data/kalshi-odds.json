@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T13:56:05.928Z",
+  "updated": "2026-12-31T18:06:35.896Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
@@ -17,8 +17,8 @@
     },
     "Chargers_Chiefs": {
       "teams": {
-        "Chargers": 22,
-        "Chiefs": 78
+        "Chargers": 23,
+        "Chiefs": 77
       },
       "eventTicker": "KXNFLGAME-27JAN02KCLAC"
     },
@@ -52,8 +52,8 @@
     },
     "Cardinals_Raiders": {
       "teams": {
-        "Raiders": 71,
-        "Cardinals": 29
+        "Raiders": 70,
+        "Cardinals": 30
       },
       "eventTicker": "KXNFLGAME-27JAN03LVARI"
     },
@@ -66,8 +66,8 @@
     },
     "Bills_Dolphins": {
       "teams": {
-        "Dolphins": 9,
-        "Bills": 91
+        "Dolphins": 10,
+        "Bills": 90
       },
       "eventTicker": "KXNFLGAME-27JAN03BUFMIA"
     },
@@ -80,8 +80,8 @@
     },
     "Panthers_Seahawks": {
       "teams": {
-        "Seahawks": 64,
-        "Panthers": 36
+        "Seahawks": 65,
+        "Panthers": 35
       },
       "eventTicker": "KXNFLGAME-27JAN03SEACAR"
     },
@@ -94,8 +94,8 @@
     },
     "Steelers_Titans": {
       "teams": {
-        "Titans": 45,
-        "Steelers": 55
+        "Titans": 44,
+        "Steelers": 56
       },
       "eventTicker": "KXNFLGAME-27JAN03PITTEN"
     },
