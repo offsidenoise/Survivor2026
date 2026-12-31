@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T10:32:52.798Z",
+  "updated": "2026-12-31T13:56:05.928Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
@@ -10,8 +10,8 @@
     },
     "Buccaneers_Rams": {
       "teams": {
-        "Buccaneers": 35,
-        "Rams": 65
+        "Buccaneers": 36,
+        "Rams": 64
       },
       "eventTicker": "KXNFLGAME-27JAN03LARTB"
     },
@@ -24,8 +24,8 @@
     },
     "Commanders_Jaguars": {
       "teams": {
-        "Commanders": 26,
-        "Jaguars": 74
+        "Commanders": 27,
+        "Jaguars": 73
       },
       "eventTicker": "KXNFLGAME-27JAN02WASJAC"
     },
@@ -52,8 +52,8 @@
     },
     "Cardinals_Raiders": {
       "teams": {
-        "Raiders": 70,
-        "Cardinals": 30
+        "Raiders": 71,
+        "Cardinals": 29
       },
       "eventTicker": "KXNFLGAME-27JAN03LVARI"
     },
@@ -87,8 +87,8 @@
     },
     "Falcons_Saints": {
       "teams": {
-        "Saints": 56,
-        "Falcons": 44
+        "Saints": 55,
+        "Falcons": 45
       },
       "eventTicker": "KXNFLGAME-27JAN03NOATL"
     },
