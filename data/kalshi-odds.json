@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:11:19.811Z",
+  "updated": "2026-12-31T23:30:47.632Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
@@ -66,8 +66,8 @@
     },
     "Bills_Dolphins": {
       "teams": {
-        "Dolphins": 9,
-        "Bills": 91
+        "Dolphins": 10,
+        "Bills": 90
       },
       "eventTicker": "KXNFLGAME-27JAN03BUFMIA"
     },
