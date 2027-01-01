@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:59:01.979Z",
+  "updated": "2027-01-01T12:35:09.988Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
@@ -80,8 +80,8 @@
     },
     "Panthers_Seahawks": {
       "teams": {
-        "Seahawks": 65,
-        "Panthers": 35
+        "Seahawks": 66,
+        "Panthers": 34
       },
       "eventTicker": "KXNFLGAME-27JAN03SEACAR"
     },
@@ -101,17 +101,10 @@
     },
     "Cowboys_Giants": {
       "teams": {
-        "Giants": 41,
-        "Cowboys": 59
+        "Giants": 42,
+        "Cowboys": 58
       },
       "eventTicker": "KXNFLGAME-27JAN03NYGDAL"
-    },
-    "Bengals_Ravens": {
-      "teams": {
-        "Bengals": 37,
-        "Ravens": 63
-      },
-      "eventTicker": "KXNFLGAME-26DEC31BALCIN"
     }
   },
   "unmapped": []
