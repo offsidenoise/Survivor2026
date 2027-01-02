@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T01:31:39.199Z",
+  "updated": "2027-01-02T08:26:23.995Z",
   "odds": {
     "Broncos_Patriots": {
       "teams": {
@@ -24,8 +24,8 @@
     },
     "Commanders_Jaguars": {
       "teams": {
-        "Commanders": 28,
-        "Jaguars": 72
+        "Commanders": 27,
+        "Jaguars": 73
       },
       "eventTicker": "KXNFLGAME-27JAN02WASJAC"
     },
@@ -38,8 +38,8 @@
     },
     "49ers_Eagles": {
       "teams": {
-        "49ers": 91,
-        "Eagles": 9
+        "49ers": 92,
+        "Eagles": 8
       },
       "eventTicker": "KXNFLGAME-27JAN03PHISF"
     },
